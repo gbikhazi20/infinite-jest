@@ -1,0 +1,51 @@
+{
+ "source": "stated in the novel, paras 2205-2218 (your pp.223-224)",
+ "note": "B.S. years sort before all subsidised years, by their real year",
+ "subsidised": [
+  {
+   "ordinal": 1,
+   "name": "Year of the Whopper",
+   "abbr": "Y.W."
+  },
+  {
+   "ordinal": 2,
+   "name": "Year of the Tucks Medicated Pad",
+   "abbr": "Y.T.M.P."
+  },
+  {
+   "ordinal": 3,
+   "name": "Year of the Trial-Size Dove Bar",
+   "abbr": "Y.T.S.D.B."
+  },
+  {
+   "ordinal": 4,
+   "name": "Year of the Perdue Wonderchicken",
+   "abbr": "Y.P.W."
+  },
+  {
+   "ordinal": 5,
+   "name": "Year of the Whisper-Quiet Maytag Dishmaster",
+   "abbr": "Y.W.Q.M.D."
+  },
+  {
+   "ordinal": 6,
+   "name": "Year of the Yushityu 2007 Mimetic-Resolution-Cartridge-View-Motherboard-Easy-To-Install-Upgrade For Infernatron/InterLace TP Systems For Home, Office, Or Mobile",
+   "abbr": "Y.Y."
+  },
+  {
+   "ordinal": 7,
+   "name": "Year of Dairy Products from the American Heartland",
+   "abbr": "Y.D.P.A.H."
+  },
+  {
+   "ordinal": 8,
+   "name": "Year of the Depend Adult Undergarment",
+   "abbr": "Y.D.A.U."
+  },
+  {
+   "ordinal": 9,
+   "name": "Year of Glad",
+   "abbr": "Y.GLAD"
+  }
+ ]
+}

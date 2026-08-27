@@ -1,0 +1,3316 @@
+[
+ {
+  "from": 88,
+  "to": 95,
+  "date": "BS-spring",
+  "prec": "era",
+  "mode": "scene",
+  "nested_in_scene": true,
+  "label": "Flashback to the first home in Weston: the garden, and Hal eating the mold",
+  "section": 1,
+  "id": 2,
+  "sort_key": [
+   0,
+   99,
+   4,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated",
+  "span": "month"
+ },
+ {
+  "from": 379,
+  "to": 385,
+  "date": "BS-earlier",
+  "prec": "span",
+  "mode": "expository",
+  "label": "Bruce Green, Mildred Bonk, and how they ended up together",
+  "section": 6,
+  "id": 10,
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1506,
+  "to": 1522,
+  "date": "BS-earlier",
+  "prec": "span",
+  "mode": "reference",
+  "label": "Hal's schoolboy essay comparing Steve McGarrett and Frank Furillo as heroes",
+  "section": 25,
+  "id": 39,
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2810,
+  "to": 2892,
+  "date": "BS-earlier",
+  "prec": "span",
+  "mode": "expository",
+  "label": "Orin's backstory: why he chose B.U., how he became a punter, and the twirler",
+  "section": 36,
+  "id": 70,
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2969,
+  "to": 3004,
+  "date": "BS-earlier",
+  "prec": "span",
+  "mode": "expository",
+  "label": "Mario's birth and condition, his standing at E.T.A., and what Hal makes of him",
+  "section": 39,
+  "id": 75,
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 3359,
+  "to": 3363,
+  "date": "BS-earlier",
+  "prec": "span",
+  "mode": "expository",
+  "label": "James Incandenza and Lyle in the weight room, late at night",
+  "section": 43,
+  "id": 83,
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4122,
+  "to": 4147,
+  "date": "BS-earlier",
+  "prec": "span",
+  "mode": "expository",
+  "label": "Gately Getting In Touch with his childhood, his mother, and the couch",
+  "section": 46,
+  "id": 96,
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 6859,
+  "to": 6910,
+  "date": "BS-earlier",
+  "prec": "span",
+  "mode": "expository",
+  "label": "Joelle on Orin, on Jim, and on what the Work was doing",
+  "section": 70,
+  "id": 161,
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1669,
+  "to": 1717,
+  "date": "BS-1960-winter",
+  "prec": "season",
+  "mode": "scene",
+  "label": "Tucson garage: Jim's father's monologue to him at ten, and the tennis lesson",
+  "section": 28,
+  "id": 45,
+  "sort_key": [
+   0,
+   1960,
+   1,
+   99
+  ],
+  "bucket": "B.S. 1960, winter",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 4470,
+  "to": 4573,
+  "date": "BS-1963-winter",
+  "prec": "season",
+  "mode": "scene",
+  "label": "Sepulveda: Jim and his father wrestle the bed frame, and what Jim learned about resistance",
+  "section": 51,
+  "id": 106,
+  "sort_key": [
+   0,
+   1963,
+   1,
+   99
+  ],
+  "bucket": "B.S. 1963, winter",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 228,
+  "to": 323,
+  "date": "YTMP-04-01",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Hal at ten with the 'professional conversationalist' who is his father in disguise",
+  "section": 3,
+  "id": 6,
+  "sort_key": [
+   1,
+   2,
+   4,
+   1
+  ],
+  "bucket": "Y.T.M.P. 04-01",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 366,
+  "to": 378,
+  "date": "YTSDB",
+  "prec": "year",
+  "mode": "scene",
+  "label": "Clenette's account of Wardine, Reginald and Roy Tony",
+  "section": 6,
+  "id": 9,
+  "sort_key": [
+   1,
+   3,
+   99,
+   99
+  ],
+  "bucket": "Y.T.S.D.B.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1469,
+  "to": 1492,
+  "date": "YDPAH-06-21",
+  "prec": "day",
+  "mode": "reference",
+  "label": "The InterLace memo forwarding Dwayne Glynn's accident claim about the barrel of bricks",
+  "section": 24,
+  "id": 38,
+  "sort_key": [
+   1,
+   7,
+   6,
+   21
+  ],
+  "bucket": "Y.D.P.A.H. 06-21",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 555,
+  "to": 574,
+  "date": "YDPAH-autumn",
+  "prec": "season",
+  "mode": "mixed",
+  "label": "Gately's burglary career, and the DuPlessis job that went wrong",
+  "section": 10,
+  "id": 17,
+  "sort_key": [
+   1,
+   7,
+   10,
+   99
+  ],
+  "bucket": "Y.D.P.A.H. (autumn)",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 345,
+  "to": 364,
+  "date": "YDAU-04-01",
+  "prec": "day",
+  "mode": "scene",
+  "label": "The medical attache's Wednesday routine, and the unlabelled cartridge that arrives",
+  "section": 5,
+  "id": 8,
+  "sort_key": [
+   1,
+   8,
+   4,
+   1
+  ],
+  "bucket": "Y.D.A.U. 04-01",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 470,
+  "to": 470,
+  "date": "YDAU-04-01",
+  "prec": "day",
+  "time": "2010h",
+  "mode": "scene",
+  "note": "single paragraph; same pattern as the attache coda in section 15",
+  "label": "The medical attache is still watching the unlabelled cartridge",
+  "section": 7,
+  "id": 12,
+  "sort_key": [
+   1,
+   8,
+   4,
+   1
+  ],
+  "bucket": "Y.D.A.U. 04-01",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 549,
+  "to": 550,
+  "date": "YDAU-04-02",
+  "prec": "day",
+  "time": "0015h",
+  "mode": "scene",
+  "note": "two-paragraph attache coda, same pattern as sections 7 and 15",
+  "label": "The medical attache, still watching, in a recursive loop",
+  "section": 9,
+  "id": 15,
+  "sort_key": [
+   1,
+   8,
+   4,
+   2
+  ],
+  "bucket": "Y.D.A.U. 04-02",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 761,
+  "to": 761,
+  "date": "YDAU-04-02",
+  "prec": "day",
+  "time": "0145h",
+  "mode": "scene",
+  "label": "The medical attache's wife comes home and sees what he is watching",
+  "section": 15,
+  "id": 25,
+  "sort_key": [
+   1,
+   8,
+   4,
+   2
+  ],
+  "bucket": "Y.D.A.U. 04-02",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 824,
+  "to": 833,
+  "date": "YDAU-04-02",
+  "prec": "day",
+  "mode": "mixed",
+  "label": "Tiny Ewell arrives at detox, and what the men there look like to him",
+  "section": 16,
+  "id": 27,
+  "sort_key": [
+   1,
+   8,
+   4,
+   2
+  ],
+  "bucket": "Y.D.A.U. 04-02",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 836,
+  "to": 930,
+  "date": "YDAU-04-30",
+  "prec": "day",
+  "time": "sunset",
+  "mode": "scene",
+  "label": "Marathe and Steeply on the attache's disappearance, and on Luria",
+  "section": 17,
+  "id": 28,
+  "sort_key": [
+   1,
+   8,
+   4,
+   30
+  ],
+  "bucket": "Y.D.A.U. 04-30",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 1081,
+  "to": 1142,
+  "date": "YDAU-04-30",
+  "prec": "thread",
+  "mode": "scene",
+  "date_source": "thread: continues the Marathe/Steeply outcropping conversation dated in other sections",
+  "label": "Marathe and Steeply on the outcropping: what a nation is willing to die for",
+  "section": 18,
+  "id": 30,
+  "sort_key": [
+   1,
+   8,
+   4,
+   30
+  ],
+  "bucket": "Y.D.A.U. 04-30",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 1353,
+  "to": 1369,
+  "date": "YDAU-04-30",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Marathe and Steeply on why Boston, and on the anti-film itself",
+  "section": 21,
+  "id": 33,
+  "sort_key": [
+   1,
+   8,
+   4,
+   30
+  ],
+  "bucket": "Y.D.A.U. 04-30",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 3007,
+  "to": 3055,
+  "date": "YDAU-04-30",
+  "prec": "day",
+  "time": "night",
+  "mode": "scene",
+  "label": "Marathe and Steeply under the desert stars: DuPlessis, and the cells",
+  "section": 40,
+  "id": 76,
+  "sort_key": [
+   1,
+   8,
+   4,
+   30
+  ],
+  "bucket": "Y.D.A.U. 04-30",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 3344,
+  "to": 3348,
+  "date": "YDAU-04-30",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Marathe on the choreography of their interface, and what he remains unsure of",
+  "section": 43,
+  "id": 81,
+  "sort_key": [
+   1,
+   8,
+   4,
+   30
+  ],
+  "bucket": "Y.D.A.U. 04-30",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 3815,
+  "to": 3980,
+  "date": "YDAU-04-30",
+  "prec": "day",
+  "time": "night",
+  "mode": "scene",
+  "label": "Marathe and Steeply on the outcropping: what a person chooses to love, and the soup",
+  "section": 45,
+  "id": 90,
+  "sort_key": [
+   1,
+   8,
+   4,
+   30
+  ],
+  "bucket": "Y.D.A.U. 04-30",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 4283,
+  "to": 4374,
+  "date": "YDAU-05-01",
+  "prec": "day",
+  "time": "pre-dawn",
+  "mode": "scene",
+  "label": "Marathe and Steeply on the Olders experiments, p-terminals, and what the rats chose",
+  "section": 49,
+  "id": 102,
+  "sort_key": [
+   1,
+   8,
+   5,
+   1
+  ],
+  "bucket": "Y.D.A.U. 05-01",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 4439,
+  "to": 4468,
+  "date": "YDAU-05-01",
+  "prec": "day",
+  "time": "pre-dawn",
+  "mode": "scene",
+  "label": "Marathe and Steeply on how many copies exist, and on the filmmaker himself",
+  "section": 50,
+  "id": 105,
+  "sort_key": [
+   1,
+   8,
+   5,
+   1
+  ],
+  "bucket": "Y.D.A.U. 05-01",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 4613,
+  "to": 4641,
+  "date": "YDAU-05-01",
+  "prec": "day",
+  "time": "pre-dawn",
+  "mode": "scene",
+  "label": "Marathe and Steeply on the samizdat, Hank Hoyne, and the Read-Onlies",
+  "section": 51,
+  "id": 108,
+  "sort_key": [
+   1,
+   8,
+   5,
+   1
+  ],
+  "bucket": "Y.D.A.U. 05-01",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 4814,
+  "to": 4854,
+  "date": "YDAU-05-01",
+  "prec": "day",
+  "time": "pre-dawn to dawn",
+  "mode": "scene",
+  "label": "Marathe and Steeply on the Odalisque, and each type's temptation",
+  "section": 53,
+  "id": 114,
+  "sort_key": [
+   1,
+   8,
+   5,
+   1
+  ],
+  "bucket": "Y.D.A.U. 05-01",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 5870,
+  "to": 6020,
+  "date": "YDAU-05-01",
+  "prec": "day",
+  "time": "pre-dawn into sunrise",
+  "mode": "scene",
+  "note": "one continuous conversation; no internal scene break",
+  "label": "Steeply tells Marathe about his father's obsession, and the sun comes up",
+  "section": 61,
+  "id": 136,
+  "sort_key": [
+   1,
+   8,
+   5,
+   1
+  ],
+  "bucket": "Y.D.A.U. 05-01",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 327,
+  "to": 342,
+  "date": "YDAU-05-09",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Hal takes a late call from Orin; Mario wakes and asks who it was",
+  "section": 4,
+  "id": 7,
+  "sort_key": [
+   1,
+   8,
+   5,
+   9
+  ],
+  "bucket": "Y.D.A.U. 05-09",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 472,
+  "to": 510,
+  "date": "YDAU-10",
+  "prec": "month",
+  "mode": "mixed",
+  "label": "Orin's mornings in Phoenix: the Jacuzzi, the roaches, and the Subjects",
+  "section": 8,
+  "id": 13,
+  "sort_key": [
+   1,
+   8,
+   10,
+   99
+  ],
+  "bucket": "Y.D.A.U. 10",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 1311,
+  "to": 1351,
+  "date": "YDAU-10",
+  "prec": "month",
+  "time": "1900h",
+  "mode": "scene",
+  "label": "Mario and Millicent Kent on the hillside, and the only romantic hour he ever had",
+  "section": 20,
+  "id": 32,
+  "sort_key": [
+   1,
+   8,
+   10,
+   99
+  ],
+  "bucket": "Y.D.A.U. 10",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 1860,
+  "to": 1907,
+  "date": "YDAU-10",
+  "prec": "month",
+  "time": "0000-0100h",
+  "mode": "scene",
+  "label": "The WYYY studio: Madame Psychosis's broadcast and the student engineer",
+  "section": 32,
+  "id": 51,
+  "sort_key": [
+   1,
+   8,
+   10,
+   99
+  ],
+  "bucket": "Y.D.A.U. 10",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 1908,
+  "to": 1947,
+  "date": "YDAU-10",
+  "prec": "month",
+  "mode": "mixed",
+  "label": "Mario and Hal listening at E.T.A., with the broadcast threaded through",
+  "section": 32,
+  "id": 52,
+  "sort_key": [
+   1,
+   8,
+   10,
+   99
+  ],
+  "bucket": "Y.D.A.U. 10",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 4149,
+  "to": 4152,
+  "date": "YDAU-10",
+  "prec": "month",
+  "time": "midnight",
+  "mode": "scene",
+  "label": "Hal and Mario's midnight habit of listening to WYYY together",
+  "section": 47,
+  "id": 97,
+  "sort_key": [
+   1,
+   8,
+   10,
+   99
+  ],
+  "bucket": "Y.D.A.U. 10",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 611,
+  "to": 625,
+  "date": "YDAU-11-01",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Denver: Orin punting in the rain, yelling at his holder between snaps",
+  "section": 14,
+  "id": 22,
+  "sort_key": [
+   1,
+   8,
+   11,
+   1
+  ],
+  "bucket": "Y.D.A.U. 11-01",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 578,
+  "to": 584,
+  "date": "YDAU-11-03",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Troeltsch sick in his subdormitory room, ducking drills",
+  "section": 12,
+  "id": 19,
+  "sort_key": [
+   1,
+   8,
+   11,
+   3
+  ],
+  "bucket": "Y.D.A.U. 11-03",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 932,
+  "to": 1080,
+  "date": "YDAU-11-03",
+  "prec": "day",
+  "time": "1640h",
+  "mode": "mixed",
+  "date_source": "stated in the section's opening line, not its header",
+  "label": "E.T.A. males' locker room after drills: Troeltsch's pop quiz, and the talk of exhaustion",
+  "section": 18,
+  "id": 29,
+  "sort_key": [
+   1,
+   8,
+   11,
+   3
+  ],
+  "bucket": "Y.D.A.U. 11-03",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 1144,
+  "to": 1308,
+  "date": "YDAU-11-03",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "note": "tours seven Big Buddy rooms simultaneously; deliberately not subdivided",
+  "label": "Big Buddy sessions across E.T.A.: Hal, Wayne, Pemulis, Schacht, Troeltsch, Struck, Stice",
+  "section": 19,
+  "id": 31,
+  "sort_key": [
+   1,
+   8,
+   11,
+   3
+  ],
+  "bucket": "Y.D.A.U. 11-03",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 1421,
+  "to": 1452,
+  "date": "YDAU-11-03",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Orin telephones Hal about the hands, and the man whose face made a sizeable sound",
+  "section": 23,
+  "id": 36,
+  "sort_key": [
+   1,
+   8,
+   11,
+   3
+  ],
+  "bucket": "Y.D.A.U. 11-03",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 1720,
+  "to": 1724,
+  "date": "YDAU-11-04",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Pemulis's errand into Cambridge and Allston to make the buy",
+  "section": 29,
+  "id": 46,
+  "sort_key": [
+   1,
+   8,
+   11,
+   4
+  ],
+  "bucket": "Y.D.A.U. 11-04",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 1731,
+  "to": 1736,
+  "date": "YDAU-11-04",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Ennet House day shift, the empty East Courts, and Pemulis on the phone",
+  "section": 29,
+  "id": 48,
+  "sort_key": [
+   1,
+   8,
+   11,
+   4
+  ],
+  "bucket": "Y.D.A.U. 11-04",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2336,
+  "to": 2625,
+  "date": "YDAU-11-05",
+  "prec": "day",
+  "mode": "scene",
+  "note": "one unbroken telephone call; 290 paragraphs, no internal scene break",
+  "label": "Orin telephones Hal: the can't-miss interval, being followed, and how Himself was found",
+  "section": 35,
+  "id": 65,
+  "sort_key": [
+   1,
+   8,
+   11,
+   5
+  ],
+  "bucket": "Y.D.A.U. 11-05",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 1973,
+  "to": 2009,
+  "date": "YDAU-11-06",
+  "prec": "day",
+  "time": "1610h",
+  "mode": "scene",
+  "label": "E.T.A. weight room: Kornspan under the bar, Freer spotting, Pemulis clowning",
+  "section": 33,
+  "id": 54,
+  "sort_key": [
+   1,
+   8,
+   11,
+   6
+  ],
+  "bucket": "Y.D.A.U. 11-06",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2106,
+  "to": 2178,
+  "date": "YDAU-11-06",
+  "prec": "day",
+  "mode": "mixed",
+  "label": "Pemulis shows Hal and Axford the DMZ tablets; the weeks of tournaments ahead",
+  "section": 33,
+  "id": 57,
+  "sort_key": [
+   1,
+   8,
+   11,
+   6
+  ],
+  "bucket": "Y.D.A.U. 11-06",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2652,
+  "to": 2728,
+  "date": "YDAU-11-06",
+  "prec": "day",
+  "mode": "scene",
+  "date_conflict": "header says 6 Nov, but para 2168 in \u00a733 (also 6 Nov) calls this meet 'tomorrow', implying 7 Nov",
+  "label": "Away at Port Washington: Wayne and Hal win, Pemulis is sick, Schacht plays his man",
+  "section": 36,
+  "id": 67,
+  "sort_key": [
+   1,
+   8,
+   11,
+   6
+  ],
+  "bucket": "Y.D.A.U. 11-06",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2729,
+  "to": 2798,
+  "date": "YDAU-11-06",
+  "prec": "day",
+  "time": "0832h",
+  "mode": "scene",
+  "label": "Ennet House morning: Gately, Geoffrey Day, Charlotte Treat and Lenz needling each other",
+  "section": 36,
+  "id": 68,
+  "sort_key": [
+   1,
+   8,
+   11,
+   6
+  ],
+  "bucket": "Y.D.A.U. 11-06",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2799,
+  "to": 2809,
+  "date": "YDAU-11-06",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "date_conflict": "same conflict as the meet it returns from",
+  "label": "The bus home from Long Island; Troeltsch commentating into his fist",
+  "section": 36,
+  "id": 69,
+  "sort_key": [
+   1,
+   8,
+   11,
+   6
+  ],
+  "bucket": "Y.D.A.U. 11-06",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2183,
+  "to": 2204,
+  "date": "YDAU-11-07",
+  "prec": "day",
+  "mode": "mixed",
+  "label": "Joelle at the end of her rope; east through Boston toward Notkin's party",
+  "section": 34,
+  "id": 58,
+  "sort_key": [
+   1,
+   8,
+   11,
+   7
+  ],
+  "bucket": "Y.D.A.U. 11-07",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2240,
+  "to": 2298,
+  "date": "YDAU-11-07",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Notkin's party: the film scholars, and the Concavity/Convexity quarrel",
+  "section": 34,
+  "id": 62,
+  "sort_key": [
+   1,
+   8,
+   11,
+   7
+  ],
+  "bucket": "Y.D.A.U. 11-07",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2299,
+  "to": 2327,
+  "date": "YDAU-11-07",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Joelle locked in Notkin's bathroom; her Daddy; the knocking at the door",
+  "section": 34,
+  "id": 63,
+  "sort_key": [
+   1,
+   8,
+   11,
+   7
+  ],
+  "bucket": "Y.D.A.U. 11-07",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2925,
+  "to": 2934,
+  "date": "YDAU-11-07",
+  "prec": "day",
+  "mode": "expository",
+  "label": "deLint's and Thode's prorector courses; the Deviant Geometries midterm paper",
+  "section": 38,
+  "id": 72,
+  "sort_key": [
+   1,
+   8,
+   11,
+   7
+  ],
+  "bucket": "Y.D.A.U. 11-07",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 3079,
+  "to": 3184,
+  "date": "YDAU-11-08",
+  "prec": "day",
+  "mode": "scene",
+  "date_source": "para 3079 states Interdependence Day, Sunday",
+  "label": "The Eschaton game escalates: Ingersoll strikes Kittenplan, and the map becomes the territory",
+  "section": 41,
+  "id": 78,
+  "sort_key": [
+   1,
+   8,
+   11,
+   8
+  ],
+  "bucket": "Y.D.A.U. 11-08",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 3239,
+  "to": 3341,
+  "date": "YDAU-11-08",
+  "prec": "day",
+  "time": "evening",
+  "mode": "mixed",
+  "label": "Gately at the White Flag meeting: the raffle break, Joelle, Erdedy, and why the cliches work",
+  "section": 42,
+  "id": 80,
+  "sort_key": [
+   1,
+   8,
+   11,
+   8
+  ],
+  "bucket": "Y.D.A.U. 11-08",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 3367,
+  "to": 3434,
+  "date": "YDAU-11-08",
+  "prec": "day",
+  "time": "after supper",
+  "mode": "scene",
+  "depicts": "BS-late / early subsidised years",
+  "label": "Interdependence Day gala in the dining hall; Mario's ONANtiad opens on Johnny Gentle",
+  "section": 44,
+  "id": 84,
+  "sort_key": [
+   1,
+   8,
+   11,
+   8
+  ],
+  "bucket": "Y.D.A.U. 11-08",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 3435,
+  "to": 3462,
+  "date": "YDAU-11-08",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "label": "Lyle and LaMont Chu in the weight room below, while the gala runs upstairs",
+  "section": 44,
+  "id": 85,
+  "sort_key": [
+   1,
+   8,
+   11,
+   8
+  ],
+  "bucket": "Y.D.A.U. 11-08",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 3463,
+  "to": 3572,
+  "date": "YDAU-11-08",
+  "prec": "day",
+  "time": "evening",
+  "mode": "mixed",
+  "depicts": "BS-late / early subsidised years",
+  "label": "The ONANtiad continues: the newspaper-header montage of the O.N.A.N. treaty",
+  "section": 44,
+  "id": 86,
+  "sort_key": [
+   1,
+   8,
+   11,
+   8
+  ],
+  "bucket": "Y.D.A.U. 11-08",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 3573,
+  "to": 3748,
+  "date": "YDAU-11-08",
+  "prec": "day",
+  "time": "evening",
+  "mode": "mixed",
+  "depicts": "BS-late / early subsidised years",
+  "label": "The ONANtiad's cabinet scene: Tine's Interdependence plan and the naming of the Convexity",
+  "section": 44,
+  "id": 87,
+  "sort_key": [
+   1,
+   8,
+   11,
+   8
+  ],
+  "bucket": "Y.D.A.U. 11-08",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 4013,
+  "to": 4099,
+  "date": "YDAU-11-08",
+  "prec": "day",
+  "time": "evening",
+  "mode": "mixed",
+  "depicts": "BS-late / early subsidised years",
+  "continues_from": 36,
+  "label": "The ONANtiad resumes: Gentle's cabinet, Tine, Veals and Luria P---",
+  "section": 45,
+  "id": 94,
+  "sort_key": [
+   1,
+   8,
+   11,
+   8
+  ],
+  "bucket": "Y.D.A.U. 11-08",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 4164,
+  "to": 4242,
+  "date": "YDAU-11-09",
+  "prec": "day",
+  "time": "dawn to 0720h",
+  "mode": "scene",
+  "label": "Dawn drills: the Side-to-Sides, then Schtitt on the court's borders and the cold",
+  "section": 48,
+  "id": 99,
+  "sort_key": [
+   1,
+   8,
+   11,
+   9
+  ],
+  "bucket": "Y.D.A.U. 11-09",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 5057,
+  "to": 5069,
+  "date": "YDAU-11-09",
+  "prec": "day",
+  "time": "late p.m.",
+  "mode": "scene",
+  "label": "Pemulis in Dr. Rusk's office, being assessed",
+  "section": 56,
+  "id": 118,
+  "sort_key": [
+   1,
+   8,
+   11,
+   9
+  ],
+  "bucket": "Y.D.A.U. 11-09",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 5070,
+  "to": 5091,
+  "date": "YDAU-11-09",
+  "prec": "day",
+  "time": "late p.m.",
+  "mode": "scene",
+  "label": "Pemulis crossing the Comm.-Ad. building to Avril's doorless office; Wayne there",
+  "section": 56,
+  "id": 119,
+  "sort_key": [
+   1,
+   8,
+   11,
+   9
+  ],
+  "bucket": "Y.D.A.U. 11-09",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 4659,
+  "to": 4700,
+  "date": "YDAU-11-10",
+  "prec": "day",
+  "mode": "mixed",
+  "label": "Hal and Axford wait to be seen; Avril's discussion group with the little kids next door",
+  "section": 52,
+  "id": 110,
+  "sort_key": [
+   1,
+   8,
+   11,
+   10
+  ],
+  "bucket": "Y.D.A.U. 11-10",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 4720,
+  "to": 4803,
+  "date": "YDAU-11-10",
+  "prec": "day",
+  "mode": "scene",
+  "note": "narrated in past tense throughout, unlike the surrounding material; may be a displaced earlier scene rather than 10 Nov",
+  "label": "Tavis's office: Stice's audience, then Hal waiting with Avril and the apple",
+  "section": 52,
+  "id": 112,
+  "sort_key": [
+   1,
+   8,
+   11,
+   10
+  ],
+  "bucket": "Y.D.A.U. 11-10",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 4858,
+  "to": 4984,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "0450h",
+  "mode": "scene",
+  "label": "Gately and Joelle in the front office before dawn: the veil, U.H.I.D., and hiding openly",
+  "section": 54,
+  "id": 115,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "~2130-2200h",
+  "mode": "scene",
+  "label": "Lenz and Green walk west from the Brookline Young People's AA meeting; Lenz monologues",
+  "from": 5094,
+  "to": 5135,
+  "section": 57,
+  "id": 120,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "lunchtime",
+  "mode": "scene",
+  "label": "Hal on his bunk at E.T.A.; Pemulis looks in, then Wayne",
+  "from": 5136,
+  "to": 5144,
+  "section": 57,
+  "id": 121,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "~2200h",
+  "mode": "scene",
+  "label": "Lenz and Green continue along Faneuil St.; cults and real estate",
+  "from": 5145,
+  "to": 5161,
+  "section": 57,
+  "id": 122,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "to ~2329h",
+  "mode": "scene",
+  "label": "MISSED HEADER. Gately's front-office resident interface snippets, dialogue only",
+  "from": 5162,
+  "to": 5221,
+  "section": 58,
+  "id": 123,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "header",
+  "time": null,
+  "mode": "scene",
+  "label": "Orin in Phoenix with the Swiss hand-model; the Subject and the One",
+  "note": "header governs; past-tense register is per-storyline, not a date signal",
+  "from": 5222,
+  "to": 5229,
+  "section": 58,
+  "id": 124,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "label": "E.T.A. halls: blindfolded Arslanian with Schacht, then Pemulis on annulation",
+  "from": 5230,
+  "to": 5375,
+  "section": 58,
+  "id": 125,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "late evening",
+  "mode": "scene",
+  "label": "Lenz and Green up the Spur to Union Sq.; they separate; Lenz and the dog",
+  "from": 5376,
+  "to": 5425,
+  "section": 58,
+  "id": 126,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "night",
+  "mode": "mixed",
+  "label": "Mario's insomnia at HmH; night walks on the Enfield Marine grounds",
+  "from": 5426,
+  "to": 5448,
+  "section": 58,
+  "id": 127,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "evening",
+  "mode": "mixed",
+  "label": "Gately's live-in Staff evening rounds at Ennet House",
+  "from": 5449,
+  "to": 5463,
+  "section": 58,
+  "id": 128,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "header",
+  "time": null,
+  "mode": "scene",
+  "label": "Orin and the wheelchair man's 'survey': what do you miss",
+  "note": "header governs; past-tense register is per-storyline, not a date signal",
+  "from": 5464,
+  "to": 5532,
+  "section": 58,
+  "id": 129,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "~2315-2359h",
+  "mode": "mixed",
+  "label": "Ennet House curfew and the nightly parking-lot car switch",
+  "from": 5533,
+  "to": 5560,
+  "section": 58,
+  "id": 130,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "~2359h",
+  "mode": "scene",
+  "label": "Gately and a feverish Doony Glynn upstairs, after his car keys",
+  "from": 5561,
+  "to": 5589,
+  "section": 58,
+  "id": 131,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "~midnight",
+  "mode": "scene",
+  "label": "The fight outside Ennet House; Gately is shot",
+  "crosses_midnight": true,
+  "note": "resolved: a later passage (your p.650) dates the Lenz free-for-all to Wednesday",
+  "from": 5590,
+  "to": 5624,
+  "section": 58,
+  "id": 132,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "after midnight",
+  "mode": "scene",
+  "label": "Aftermath in the street; Joelle; Gately going under",
+  "crosses_midnight": true,
+  "note": "resolved: a later passage (your p.650) dates the Lenz free-for-all to Wednesday",
+  "from": 5625,
+  "to": 5724,
+  "section": 58,
+  "id": 133,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 5773,
+  "to": 5867,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "1810h",
+  "mode": "scene",
+  "note": "one continuous supper; no internal scene break",
+  "label": "Supper in the E.T.A. dining hall: Stice's parents, Pemulis on the milk, and Troeltsch's cold",
+  "section": 60,
+  "id": 135,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6076,
+  "to": 6188,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "afternoon",
+  "mode": "scene",
+  "label": "Hal against Stice on Court 6, with deLint briefing Steeply on what the Show does to players",
+  "section": 63,
+  "id": 138,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6233,
+  "to": 6340,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "1625h",
+  "mode": "scene",
+  "label": "The little kids map the tunnels under E.T.A. and open the wrong refrigerator",
+  "section": 63,
+  "id": 140,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6341,
+  "to": 6462,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "afternoon",
+  "mode": "scene",
+  "label": "The match resumes: Steeply and Poutrincourt on pressure, and the two ways it ends",
+  "section": 63,
+  "continues_from": 77,
+  "id": 141,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6490,
+  "to": 6511,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "after supper",
+  "mode": "mixed",
+  "depicts": "the cartridge's own present",
+  "label": "Hal watching cartridges alone, among them Wave Bye-Bye to the Bureaucrat",
+  "section": 65,
+  "id": 143,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 7022,
+  "to": 7028,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "label": "Mario filming at the Center Courts; Schtitt asleep in room 106",
+  "section": 71,
+  "id": 164,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 7029,
+  "to": 7091,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "label": "Mario through the Comm.-Ad. halls with the Bolex; Zweig, then LaMont Chu",
+  "section": 71,
+  "id": 165,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 7092,
+  "to": 7243,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "late evening",
+  "mode": "scene",
+  "label": "Mario and Avril in her office: how can you tell if somebody's sad",
+  "section": 71,
+  "id": 166,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 7244,
+  "to": 7359,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "pre-dawn",
+  "mode": "scene",
+  "crosses_midnight": true,
+  "label": "Hal and Mario in the dark: the dream, S. Johnson, Orin, kinds of lying",
+  "section": 71,
+  "id": 167,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 7360,
+  "to": 7485,
+  "date": "YDAU-11-11",
+  "prec": "inferred",
+  "time": "night",
+  "mode": "scene",
+  "date_source": "inherited from the scene it is embedded in; carries no date marker of its own",
+  "label": "Marathe and Kate Gompert at Ryle's: the wheelchair, his wife, what he chose",
+  "section": 71,
+  "id": 168,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 7486,
+  "to": 7566,
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "time": "pre-dawn to dawn",
+  "mode": "scene",
+  "crosses_midnight": true,
+  "continues_from": 4,
+  "label": "Hal and Mario resume: Hal's confession about the Bob Hope and the thirty days",
+  "section": 71,
+  "id": 169,
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6023,
+  "to": 6073,
+  "date": "YDAU-11-13",
+  "prec": "day",
+  "time": "0245h",
+  "mode": "scene",
+  "label": "Ennet House in the small hours: Gately listening to Geoffrey Day and Eugenio M.",
+  "section": 62,
+  "id": 137,
+  "sort_key": [
+   1,
+   8,
+   11,
+   13
+  ],
+  "bucket": "Y.D.A.U. 11-13",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2895,
+  "to": 2922,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Poor Tony Krause's decline, and the seizure on the Green Line",
+  "section": 37,
+  "id": 71,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6465,
+  "to": 6487,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "mode": "mixed",
+  "label": "The Man o' War Grille in Inman Square, and Matty Pemulis on his Da",
+  "section": 64,
+  "id": 142,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6514,
+  "to": 6527,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Poor Tony Krause at the Cambridge hospital, and the aliases going round Ennet House",
+  "section": 66,
+  "id": 144,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6569,
+  "to": 6582,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Kate Gompert and Ruth van Cleve on the street near Inman Square",
+  "section": 67,
+  "id": 146,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6583,
+  "to": 6588,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "mode": "scene",
+  "note": "a six-paragraph simultaneous survey of several people at one hour",
+  "label": "E.T.A. at that same hour: Lyle, Schtitt and Mario, Avril at the phone",
+  "section": 67,
+  "id": 147,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6589,
+  "to": 6620,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "label": "The girls' viewing room: Hal, Boone, Unwin and Bash put on Blood Sister",
+  "section": 67,
+  "id": 148,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6645,
+  "to": 6667,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "label": "A CA meeting: the speaker's story, with Joelle in the audience",
+  "section": 67,
+  "id": 150,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6668,
+  "to": 6680,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "time": "evening",
+  "mode": "mixed",
+  "label": "Blood Sister resolves, and the viewing room takes it in",
+  "section": 67,
+  "continues_from": 79,
+  "id": 151,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6681,
+  "to": 6691,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Gompert and van Cleve again: the man who insists he is a witness",
+  "section": 67,
+  "continues_from": 77,
+  "id": 152,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6694,
+  "to": 6706,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "time": "2212h",
+  "mode": "scene",
+  "label": "Lenz in fluorescent yellow, alert in six directions, turning onto Prospect",
+  "section": 68,
+  "id": 153,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6709,
+  "to": 6715,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "mode": "scene",
+  "label": "Poor Tony sprinting, and what his father used to say",
+  "section": 69,
+  "id": 154,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6734,
+  "to": 6738,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "mode": "scene",
+  "label": "A woman lying beside Gately, watching him",
+  "section": 70,
+  "id": 156,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6793,
+  "to": 6858,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "label": "Marathe waits outside Ennet House in disguise; a man explains the machines to him",
+  "section": 70,
+  "id": 160,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6911,
+  "to": 6934,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "mode": "mixed",
+  "label": "Joelle in the 5-Woman room, remembering the dinner at the Headmaster's House",
+  "section": 70,
+  "id": 162,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 6935,
+  "to": 7019,
+  "date": "YDAU-11-14",
+  "prec": "day",
+  "time": "evening",
+  "mode": "scene",
+  "label": "Marathe's intake interview at Ennet House, and Johnette Foltz clocking in",
+  "section": 70,
+  "id": 163,
+  "sort_key": [
+   1,
+   8,
+   11,
+   14
+  ],
+  "bucket": "Y.D.A.U. 11-14",
+  "lane": "timeline",
+  "span": "day"
+ },
+ {
+  "from": 2944,
+  "to": 2968,
+  "date": "YDAU-11",
+  "prec": "month",
+  "mode": "mixed",
+  "label": "Troeltsch's mock sportscasts, and Poutrincourt's lecture on Quebecois separatism",
+  "section": 39,
+  "id": 74,
+  "sort_key": [
+   1,
+   8,
+   11,
+   99
+  ],
+  "bucket": "Y.D.A.U. 11",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 5049,
+  "to": 5054,
+  "date": "YDAU-11",
+  "prec": "month",
+  "mode": "expository",
+  "label": "Rodney Tine, the Office of Unspecified Services, and the surveillance of a veiled woman",
+  "section": 55,
+  "id": 117,
+  "sort_key": [
+   1,
+   8,
+   11,
+   99
+  ],
+  "bucket": "Y.D.A.U. 11",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 6189,
+  "to": 6231,
+  "date": "YDAU-11",
+  "prec": "month",
+  "mode": "reference",
+  "label": "Correspondence between Helen Steeply and Marlon Bain",
+  "section": 63,
+  "id": 139,
+  "sort_key": [
+   1,
+   8,
+   11,
+   99
+  ],
+  "bucket": "Y.D.A.U. 11",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 192,
+  "to": 225,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "scene",
+  "label": "Erdedy waits for the woman who is bringing the marijuana",
+  "section": 2,
+  "id": 5,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 388,
+  "to": 469,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "scene",
+  "label": "Hal and Mario in the dark on whether the Moms ever got sad",
+  "section": 7,
+  "id": 11,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 513,
+  "to": 548,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "How Hal gets high in secret, and the drug culture of E.T.A.'s tunnels",
+  "section": 9,
+  "id": 14,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 551,
+  "to": 552,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Mario at eighteen, and what he gets assigned at matches",
+  "section": 9,
+  "id": 16,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 575,
+  "to": 575,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "A single paragraph on the year itself",
+  "section": 11,
+  "id": 18,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 585,
+  "to": 595,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "The recurring nightmare, and what waking from it is like",
+  "section": 12,
+  "id": 20,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 598,
+  "to": 608,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "How the Enfield Tennis Academy was founded, and Incandenza's career before it",
+  "section": 13,
+  "id": 21,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 626,
+  "to": 638,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Muscimole, the Concavity's chemistry, and Orin's recurring dream of the umpire",
+  "section": 14,
+  "id": 23,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 641,
+  "to": 760,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "scene",
+  "label": "Kate Gompert on Specials, interviewed by the resident",
+  "section": 15,
+  "id": 24,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 762,
+  "to": 822,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Schtitt and Mario on competition, tennis, and needing something bigger",
+  "section": 15,
+  "id": 26,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1371,
+  "to": 1382,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Lyle in the weight room, and what the newer kids make of him",
+  "section": 22,
+  "id": 34,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1383,
+  "to": 1419,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "scene",
+  "label": "yrstruly's account of scoring with C and Poor Tony, and how it ended",
+  "section": 22,
+  "id": 35,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1453,
+  "to": 1463,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "How Ennet House was founded, and by whom",
+  "section": 23,
+  "id": 37,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1534,
+  "to": 1544,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "reference",
+  "label": "Steeply's only published article: the transplanted heart and the purse snatcher",
+  "section": 26,
+  "id": 40,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1600,
+  "to": 1625,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "Why videophony rose and then collapsed, and the industry in masks it left behind",
+  "section": 27,
+  "id": 42,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1627,
+  "to": 1651,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "mixed",
+  "note": "quarterly event, not a single day",
+  "label": "Pemulis and Axford selling clean urine at the quarterly O.N.A.N.T.A. testing",
+  "section": 27,
+  "id": 43,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1652,
+  "to": 1667,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Michael Pemulis: where he comes from, and what he is careful about",
+  "section": 27,
+  "id": 44,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1725,
+  "to": 1730,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "What DMZ is, where it came from, and what it is said to do",
+  "section": 29,
+  "id": 47,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1748,
+  "to": 1809,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "reference",
+  "label": "Tennis and the Feral Prodigy: Hal's narrated instructional film",
+  "section": 30,
+  "id": 49,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1816,
+  "to": 1856,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "reference",
+  "label": "Transcripts from Pat Montesian's resident drop-in hours",
+  "section": 31,
+  "id": 50,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1948,
+  "to": 1970,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "The Enfield Marine Public Health Hospital grounds, its seven units, and Ennet House",
+  "section": 32,
+  "id": 53,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2010,
+  "to": 2065,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "What you come to learn around a Substance-recovery halfway facility",
+  "section": 33,
+  "id": 55,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2066,
+  "to": 2105,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "note": "covers a two-month observational period, not a single day",
+  "label": "Tiny Ewell's taxonomy of the tattoos of Ennet House residents",
+  "section": 33,
+  "id": 56,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2219,
+  "to": 2231,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Joelle on Jim, on Orin, and on how she came to freebase",
+  "section": 34,
+  "id": 60,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2328,
+  "to": 2333,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Enfield MA, its hilltop, and the ATHSCME fans along the Concavity",
+  "section": 34,
+  "id": 64,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2629,
+  "to": 2651,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "How a junior tennis meet is scored, and E.T.A.'s history against Port Washington",
+  "section": 36,
+  "id": 66,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 3061,
+  "to": 3078,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "What Eschaton is: its rules, its map, and the ESCHAX.DIR program that scores it",
+  "section": 41,
+  "id": 77,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 3188,
+  "to": 3238,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "How Boston AA works: speaker meetings, the White Flag Group, and two men's testimony",
+  "section": 42,
+  "id": 79,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 3349,
+  "to": 3358,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Boston AA on Cause and responsibility, and a speaker whose story stops the room",
+  "section": 43,
+  "id": 82,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 3749,
+  "to": 3768,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "The legend of Eric Clipperton and his gun",
+  "section": 44,
+  "id": 88,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 3769,
+  "to": 3812,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "How InterLace came to replace network television: NoCoat, and Noreen Lace-Forche",
+  "section": 44,
+  "id": 89,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 3981,
+  "to": 3991,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "Clipperton's rise through the junior rankings, and what he carried",
+  "section": 45,
+  "id": 91,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 3992,
+  "to": 4005,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "mixed",
+  "label": "Gately and the Ennet House crew janitoring the Shattuck Shelter at 0800",
+  "section": 45,
+  "id": 92,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4006,
+  "to": 4012,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "How the Clipperton saga ended, and what E.T.A. made of it afterward",
+  "section": 45,
+  "id": 93,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4102,
+  "to": 4121,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "scene",
+  "label": "A White Flag Commitment in Braintree; the sober biker, and Bob Death",
+  "section": 46,
+  "id": 95,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4155,
+  "to": 4163,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "E.T.A. enrollment, gender quotas, and what worries Tavis about the numbers",
+  "section": 48,
+  "id": 98,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4243,
+  "to": 4274,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "How Gately got sober and became live-in Staff: Pat Montesian, his counselor, Ferocious Francis",
+  "section": 48,
+  "id": 100,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4275,
+  "to": 4280,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "scene",
+  "label": "Gately fielding the residents: Lenz, Doony Glynn and Smith needling each other",
+  "section": 48,
+  "id": 101,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4375,
+  "to": 4400,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "scene",
+  "date_source": "not stated; a November evening on the Ennet House errand round",
+  "label": "Gately drives Pat's Aventura across Boston and through Inman Square",
+  "section": 49,
+  "id": 103,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4401,
+  "to": 4435,
+  "date": "YDAU",
+  "prec": "inferred",
+  "mode": "scene",
+  "date_source": "not stated; placed by the A.F.R. thread, and hinged to the previous passage by Inman Square",
+  "label": "Antitoi Entertainent: the A.F.R. arrive masked, and what becomes of Lucien",
+  "section": 49,
+  "id": 104,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "timeline",
+  "span": "year"
+ },
+ {
+  "from": 4574,
+  "to": 4612,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "scene",
+  "date_source": "not stated; 'the night after' an unnamed prior day",
+  "label": "Erdedy at a Boston NA meeting: the hugging, and Roy Tony",
+  "section": 51,
+  "id": 107,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4644,
+  "to": 4658,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "The waiting room outside the Headmaster's and the Dean of Females' offices",
+  "section": 52,
+  "id": 109,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4701,
+  "to": 4719,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "Charles Tavis: how he came to E.T.A., and how he runs a room",
+  "section": 52,
+  "id": 111,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4804,
+  "to": 4811,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "note": "opens with a forward reference to three months later",
+  "label": "The administrative diddle-check, and why it comes to seem sinister",
+  "section": 52,
+  "id": 113,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 4985,
+  "to": 5046,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "mixed",
+  "label": "What Randy Lenz has taken to doing on his walks home from meetings",
+  "section": 54,
+  "id": 116,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "date": "YDAU",
+  "prec": "year",
+  "time": null,
+  "mode": "expository",
+  "label": "MISSED HEADER. InterLace and the passion for public spectation; the Back Bay pond draining; the WYYY engineer on the hillside",
+  "from": 5725,
+  "to": 5770,
+  "section": 59,
+  "id": 134,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 6528,
+  "to": 6566,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Anhedonia, psychotic depression, and what the word suicide conceals",
+  "section": 66,
+  "id": 145,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 6621,
+  "to": 6644,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "label": "Blood Sister, Himself's reception, and the St. Elizabeth's Grand Rounds",
+  "section": 67,
+  "id": 149,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 6716,
+  "to": 6731,
+  "date": "YDAU",
+  "prec": "inferred",
+  "mode": "expository",
+  "date_source": "thread: the A.F.R. cell's testing programme",
+  "label": "Fortier's cell works through the cartridges, wiring viewers to read the effect",
+  "section": 69,
+  "id": 155,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "timeline",
+  "span": "year"
+ },
+ {
+  "from": 6739,
+  "to": 6759,
+  "date": "YDAU",
+  "prec": "inferred",
+  "mode": "expository",
+  "date_source": "thread: follows Marathe's report to Fortier",
+  "label": "Fortier redirects the A.F.R. after Marathe's report; the hunt for the master copy",
+  "section": 70,
+  "id": 157,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "timeline",
+  "span": "year"
+ },
+ {
+  "from": 6760,
+  "to": 6770,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "scene",
+  "label": "Lenz working an Empire waste truck in the small hours",
+  "section": 70,
+  "id": 158,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 6771,
+  "to": 6792,
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "scene",
+  "label": "Ennet House residents comparing the cults they escaped",
+  "section": 70,
+  "id": 159,
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 1,
+  "to": 87,
+  "date": "YGLAD-11",
+  "prec": "month",
+  "mode": "scene",
+  "label": "The interview room in Tucson: Hal, C.T., deLint and three Deans",
+  "section": 1,
+  "id": 1,
+  "sort_key": [
+   1,
+   9,
+   11,
+   99
+  ],
+  "bucket": "Y.GLAD 11",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 96,
+  "to": 129,
+  "date": "YGLAD-11",
+  "prec": "month",
+  "mode": "scene",
+  "label": "The interview resumes; Hal's collapse; restrained and carried out",
+  "section": 1,
+  "id": 3,
+  "sort_key": [
+   1,
+   9,
+   11,
+   99
+  ],
+  "bucket": "Y.GLAD 11",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 130,
+  "to": 188,
+  "date": "YGLAD-11",
+  "prec": "month",
+  "mode": "scene",
+  "label": "On the men's-room floor; the Deans argue over him; rolled away toward the E.R.",
+  "section": 1,
+  "id": 4,
+  "sort_key": [
+   1,
+   9,
+   11,
+   99
+  ],
+  "bucket": "Y.GLAD 11",
+  "lane": "timeline",
+  "span": "month"
+ },
+ {
+  "from": 1545,
+  "to": 1556,
+  "date": null,
+  "prec": "none",
+  "mode": "reference",
+  "label": "Alphabetical tally of separatist groups designated terrorist or extortionist",
+  "section": 26,
+  "id": 41,
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2205,
+  "to": 2218,
+  "date": null,
+  "prec": "none",
+  "mode": "reference",
+  "label": "MISSED HEADER. Chronology of O.N.A.N. Revenue-Enhancing Subsidized Time, by year",
+  "section": 34,
+  "id": 59,
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2232,
+  "to": 2239,
+  "date": null,
+  "prec": "none",
+  "mode": "reference",
+  "label": "MISSED HEADER. Putative curriculum vitae of Helen P. Steeply",
+  "section": 34,
+  "id": 61,
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated",
+  "span": "year"
+ },
+ {
+  "from": 2938,
+  "to": 2943,
+  "date": null,
+  "prec": "none",
+  "mode": "reference",
+  "label": "The kleptomaniac's-dilemma test items",
+  "section": 39,
+  "id": 73,
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated",
+  "span": "year"
+ }
+]

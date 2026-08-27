@@ -1,0 +1,44 @@
+{
+ "body": {
+  "space": "ebook_page",
+  "slope": 0.8130081300813008,
+  "intercept": -9.756097560975604,
+  "anchors": 3,
+  "status": "validated: predicts last body page 980.5 vs stated 981 (not an anchor)",
+  "residuals_pages": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "clamp": [
+   3,
+   981
+  ]
+ },
+ "notes": {
+  "space": "notes_char_offset",
+  "slope": 0.0002555374368195379,
+  "intercept": 983.9070972865139,
+  "anchors": 3,
+  "chars_per_page": 3913.3209303739163,
+  "status": "fitted on 3 anchors (983 boundary, your p.1025, last note p.1079)"
+ },
+ "edition": {
+  "epub": "10th Anniversary ebook (Eggers foreword)",
+  "ebook_pages": {
+   "body": [
+    1,
+    1218
+   ],
+   "notes": [
+    1219,
+    1438
+   ]
+  },
+  "print": {
+   "body_last": 981,
+   "notes_first": 983,
+   "notes_last": 1079
+  }
+ }
+}

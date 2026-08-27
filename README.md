@@ -2,7 +2,7 @@
 
 A personal reading aid for David Foster Wallace's *Infinite Jest*. The novel is told out of order; this project indexes the book's passages, dates each one using the novel's own calendar (Subsidized Time), and renders them in **story order** on a local web page — gated at your current bookmark so it never spoils what you haven't read yet.
 
-Everything runs offline against your own copy of the book. The generated data files contain the novel's text and are not meant to be published.
+Everything runs offline against the copy of the book in this repo.
 
 ## Pipeline
 

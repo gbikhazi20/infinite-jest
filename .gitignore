@@ -1,13 +1,3 @@
-# Copyrighted source text — supply your own copy locally
-ij.epub
-ij.txt
-*.epub
-*.mobi
-
-# Generated files that contain the novel's text (see README)
-paragraphs.json
-site/data.json
-
 # Python
 __pycache__/
 *.py[cod]

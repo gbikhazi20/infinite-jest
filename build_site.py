@@ -9,7 +9,7 @@ written into the bundle at all, so it cannot leak through the page source.
 """
 import json, os
 
-BOOKMARK = 790          # your print page; nothing beyond this is emitted
+BOOKMARK = 920          # your print page; nothing beyond this is emitted
 OUT = "site/data.json"
 
 

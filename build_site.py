@@ -7,7 +7,7 @@ the novel's text, so it stays on disk -- it is not something to publish.
 The spoiler gate is applied HERE, at build time: nothing past BOOKMARK is
 written into the bundle at all, so it cannot leak through the page source.
 """
-import json, os
+import json, os, re
 
 BOOKMARK = 920          # your print page; nothing beyond this is emitted
 OUT = "site/data.json"
@@ -30,11 +30,18 @@ def main():
     def page(e):
         return round(min(max(b["slope"] * e + b["intercept"], 3), 981))
 
-    # note number -> its print page, via the notes segment's char-offset map
-    npage, run = {}, 0
+    # note number -> print page where the note starts, via the notes segment's
+    # char-offset map (offsets computed as in calibrate.notes_offsets). Notes
+    # are found in order: a paragraph opening "N." where N is the next number,
+    # so a stray "39." inside a note's text is not mistaken for note 39.
+    npage, run, want = {}, 0, 1
+    lo, hi = nt["clamp"]
     for p in notes:
+        m = re.match(r"(\d+)\.", p["text"])
+        if m and int(m.group(1)) == want:
+            npage[want] = round(min(max(nt["slope"] * run + nt["intercept"], lo), hi))
+            want += 1
         run += len(p["text"])
-        npage[p["page"]] = round(nt["slope"] * run + nt["intercept"])
 
     out, kept, dropped, joined = [], 0, 0, 0
     for p in ps:
@@ -47,7 +54,7 @@ def main():
             if pg > BOOKMARK:               # hard gate: never emitted
                 dropped += 1
                 continue
-            notes = [{"n": n, "p": npage.get(1219, 983)} for n in q["notes"]]
+            notes = [{"n": n, "p": npage[n]} for n in q["notes"]]
             # Stitch a wrapped line onto the paragraph it belongs to. The join
             # never crosses the passage boundary, so a hand-placed cut holds.
             if paras and prev_i is not None and body[prev_i].get("joins_next") \

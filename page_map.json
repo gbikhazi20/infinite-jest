@@ -4,7 +4,7 @@
   "slope": 0.8130081300813008,
   "intercept": -9.756097560975604,
   "anchors": 3,
-  "status": "validated: predicts last body page 980.5 vs stated 981 (not an anchor)",
+  "status": "predicts last body page 980.5 vs stated 981 (not an anchor)",
   "residuals_pages": [
    0.0,
    0.0,
@@ -17,17 +17,26 @@
  },
  "notes": {
   "space": "notes_char_offset",
-  "slope": 0.0002555374368195379,
-  "intercept": 983.9070972865139,
+  "slope": 0.00025439258718207595,
+  "intercept": 984.307038320917,
   "anchors": 3,
-  "chars_per_page": 3913.3209303739163,
-  "status": "fitted on 3 anchors (983 boundary, your p.1025, last note p.1079)"
+  "chars_per_page": 3930.9321512748,
+  "status": "fitted on p.983 (first notes page), p.1025 (anchor), p.1079 (last notes page)",
+  "residuals_pages": [
+   -1.31,
+   2.19,
+   -0.88
+  ],
+  "clamp": [
+   983,
+   1079
+  ]
  },
  "edition": {
   "epub": "10th Anniversary ebook (Eggers foreword)",
   "ebook_pages": {
    "body": [
-    1,
+    15,
     1218
    ],
    "notes": [

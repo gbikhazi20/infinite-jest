@@ -53,13 +53,10 @@ h1 em{font-style:italic;text-transform:none;letter-spacing:0;font-family:"Iowan 
 
 .ctl{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-top:.55rem}
 .ctl label{font-size:.76rem;color:var(--dim);letter-spacing:.04em;text-transform:uppercase}
-input[type=range]{flex:1;min-width:200px;accent-color:var(--accent);height:1.1rem}
 input[type=number]{width:5em;padding:.22rem .4rem;background:var(--card);
   color:var(--fg);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:.85rem;
   text-align:right}
-.step{width:1.6rem;height:1.6rem;border:1px solid var(--line);border-radius:6px;
-  color:var(--dim);background:var(--card);line-height:1}
-.step:hover{color:var(--fg);border-color:var(--dim)}
+.ctl .legend{margin-left:auto}
 .legend{display:flex;gap:.25rem;flex-wrap:wrap;align-items:center}
 .chip{display:inline-flex;align-items:center;gap:.4rem;font-size:.74rem;
   padding:.18rem .6rem .18rem .5rem;border:1px solid var(--line);border-radius:99px;
@@ -71,8 +68,9 @@ input[type=number]{width:5em;padding:.22rem .4rem;background:var(--card);
 .chip.off .sw{opacity:.25}
 
 #vizwrap{position:relative;margin-top:.45rem}
-#viz{width:100%;height:112px;display:block;cursor:crosshair;border-radius:6px;
-  background:var(--bg2)}
+#viz{width:100%;height:112px;display:block;cursor:ew-resize;border-radius:6px;
+  background:var(--bg2);touch-action:pan-y;user-select:none}
+#viz.scrubbing{cursor:grabbing}
 #tip{position:absolute;pointer-events:none;display:none;max-width:320px;
   background:#0a1e4d;color:#fff;font-size:.76rem;line-height:1.35;
   padding:.4rem .6rem;border-radius:6px;box-shadow:var(--shadow);z-index:30}
@@ -178,15 +176,12 @@ kbd{font:inherit;border:1px solid var(--line);border-radius:3px;padding:0 .3rem;
     </div>
   </div>
   <div class="ctl">
-    <label for="slider">Your bookmark, p.</label>
-    <button class="step" id="dec" title="back one page (←)">−</button>
-    <input type="range" id="slider" min="3" max="790" value="790">
-    <button class="step" id="inc" title="forward one page (→)">+</button>
-    <input type="number" id="num" min="3" max="790" value="790">
+    <label for="num">Reading position, p.</label>
+    <input type="number" id="num" min="3" max="790" value="790" title="or drag across the chart; ←/→ step a page">
     <div class="legend" id="legend"></div>
   </div>
   <div id="vizwrap"><canvas id="viz"></canvas><div id="tip"></div></div>
-  <div class="axis"><span>← each dot is a passage, placed by the page it appears on; height is where it falls in story time. Hover to identify, click to jump.</span><span>p.1 → your bookmark</span></div>
+  <div class="axis"><span>← each dot is a passage, placed by the page it appears on; height is where it falls in story time. Drag across it to move your reading position; click a dot to jump to it.</span><span>p.1 → p.981</span></div>
 </header>
 <main>
   <nav id="toc"></nav>
@@ -213,14 +208,9 @@ fetch('data.json').then(r=>r.json()).then(d=>{
   (d.years||[]).forEach(y=>YEARS[y.abbr]=y);
   const saved=+store.get('ij.pos');
   POS=saved&&saved>=3&&saved<=d.bookmark?saved:d.bookmark;
-  const s=$('slider'),n=$('num');
-  s.max=n.max=d.bookmark; s.value=n.value=POS;
-  const setPos=v=>{POS=Math.max(3,Math.min(d.bookmark,+v||3));s.value=n.value=POS;
-    store.set('ij.pos',POS);render()};
-  s.oninput=()=>setPos(s.value);
+  const n=$('num');
+  n.max=d.bookmark; n.value=POS;
   n.onchange=()=>setPos(n.value);
-  $('dec').onclick=()=>setPos(POS-1);
-  $('inc').onclick=()=>setPos(POS+1);
   $('q').oninput=()=>{Q=$('q').value.trim().toLowerCase();render()};
   $('expand').onclick=()=>{document.querySelectorAll('.p').forEach(e=>{e.classList.add('open');OPEN.add(+e.dataset.id)})};
   $('collapse').onclick=()=>{OPEN.clear();document.querySelectorAll('.p.open').forEach(e=>e.classList.remove('open'))};
@@ -234,6 +224,16 @@ fetch('data.json').then(r=>r.json()).then(d=>{
   render();
   measureHeader();
 });
+
+// One place that moves the reading position. Rendering the passage list is the
+// expensive part, so while scrubbing it runs at most once per frame.
+let renderQueued=0;
+function setPos(v){
+  const p=Math.max(3,Math.min(D.bookmark,Math.round(+v)||3));
+  if(p===POS)return;
+  POS=p;$('num').value=POS;store.set('ij.pos',POS);
+  if(!renderQueued)renderQueued=requestAnimationFrame(()=>{renderQueued=0;render()});
+}
 
 function measureHeader(){
   document.documentElement.style.setProperty('--hdr',$('hdr').offsetHeight+'px');
@@ -372,7 +372,7 @@ function render(){
       <div class="yhead"><h2>${esc(g.abbr)}</h2><span class="full">${esc(g.full)}</span>
       <span class="ct">${plural(g.buckets.reduce((a,x)=>a+x.ps.length,0),'passage')} · ${g.buckets.length} ${g.buckets.length>1?'entries':'entry'}</span></div>
       ${g.buckets.map(bucketBox).join('')}</div>`).join('')
-    ||`<p class="empty">${Q?'No passages match your search.':'Nothing revealed yet — move the slider forward.'}</p>`;
+    ||`<p class="empty">${Q?'No passages match your search.':'Nothing revealed yet — drag across the chart to move forward.'}</p>`;
 
   $('toc').innerHTML='<h2>Story order</h2>'+years.map(g=>
     `<div class="yr"><a href="#${g.id}" style="padding:0;border:0;color:inherit">${esc(g.abbr)}</a><small>${g.buckets.reduce((a,x)=>a+x.ps.length,0)}</small></div>`+
@@ -422,6 +422,11 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;trac
 
 /* ---------- map: x = page in the book, y = position in story time ---------- */
 let DOTS=[];
+const PAD={L:44,R:8,T:8,B:10};
+function pageAt(clientX){
+  const r=$('viz').getBoundingClientRect();
+  return (clientX-r.left-PAD.L)/(r.width-PAD.L-PAD.R)*D.bookmark;
+}
 function draw(){
   const c=$('viz'),x=c.getContext('2d');
   const w=c.clientWidth,h=c.clientHeight,dpr=devicePixelRatio||1;
@@ -430,7 +435,7 @@ function draw(){
   const v=k=>cs.getPropertyValue(k).trim();
   const order=D.buckets.filter(b=>b.lane==='timeline');
   const idx=new Map();order.forEach((b,i)=>b.ids.forEach(id=>idx.set(id,i)));
-  const L=44,R=8,T=8,B=10;
+  const {L,R,T,B}=PAD;
   const px=p=>L+(p/D.bookmark)*(w-L-R);
   const py=i=>T+(1-i/Math.max(1,order.length-1))*(h-T-B);
 
@@ -480,11 +485,33 @@ function nearest(e){
   for(const d of DOTS){const dd=(d.X-mx)**2+(d.Y-my)**2;if(dd<bd){bd=dd;best=d}}
   return best;
 }
-viz.onmousemove=e=>{
+let DRAG=null;     // {x0, scrubbing}
+viz.onpointerdown=e=>{
+  if(!D||e.button!==0)return;
+  viz.setPointerCapture(e.pointerId);
+  DRAG={x0:e.clientX,scrubbing:false};
+};
+viz.onpointermove=e=>{
+  if(DRAG){
+    if(!DRAG.scrubbing&&Math.abs(e.clientX-DRAG.x0)>3){
+      DRAG.scrubbing=true;viz.classList.add('scrubbing');tip.style.display='none';HOV=null}
+    if(DRAG.scrubbing){setPos(pageAt(e.clientX));return}
+  }
+  hover(e);
+};
+viz.onpointerup=e=>{
+  if(!DRAG)return;
+  const scrubbed=DRAG.scrubbing;DRAG=null;viz.classList.remove('scrubbing');
+  if(scrubbed)return;
+  const d=nearest(e);
+  if(d&&d.p.p0<=POS)jumpTo(d.p);else setPos(pageAt(e.clientX));
+};
+viz.onpointercancel=()=>{DRAG=null;viz.classList.remove('scrubbing')};
+function hover(e){
   const d=nearest(e);
   const id=d?d.p.id:null;
   if(id!==HOV){HOV=id;draw()}
-  if(!d){tip.style.display='none';return}
+  if(!d){tip.style.display='none';viz.style.cursor='';return}
   const p=d.p,on=p.p0<=POS;
   tip.innerHTML=`<b>${esc(p.label)}</b>${esc(p.bucket)} · pp.${p.p0}–${p.p1} · ${p.mode}
     ${on?'':'<br><small>past your reading position</small>'}`;
@@ -492,13 +519,12 @@ viz.onmousemove=e=>{
   const wrap=$('vizwrap').getBoundingClientRect();
   let left=d.X+12;if(left+330>wrap.width)left=d.X-12-Math.min(320,tip.offsetWidth);
   tip.style.left=Math.max(0,left)+'px';tip.style.top=Math.max(0,Math.min(d.Y-10,wrap.height-tip.offsetHeight))+'px';
-  viz.style.cursor=on?'pointer':'not-allowed';
-};
-viz.onmouseleave=()=>{HOV=null;tip.style.display='none';draw()};
-viz.onclick=e=>{
-  const d=nearest(e);if(!d||d.p.p0>POS)return;
-  const el=$('p'+d.p.id);if(!el)return;
-  if(!OPEN.has(d.p.id))el.querySelector('.phead').click();
+  viz.style.cursor=on?'pointer':'';
+}
+viz.onpointerleave=()=>{if(DRAG)return;HOV=null;tip.style.display='none';viz.style.cursor='';draw()};
+function jumpTo(p){
+  const el=$('p'+p.id);if(!el)return;
+  if(!OPEN.has(p.id))el.querySelector('.phead').click();
   el.scrollIntoView({block:'center',behavior:'instant'});
   el.animate([{boxShadow:'0 0 0 3px var(--accent)'},{boxShadow:'0 0 0 0 transparent'}],{duration:1200});
 };

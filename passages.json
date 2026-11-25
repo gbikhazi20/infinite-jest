@@ -259,6 +259,28 @@
   "lane": "undated"
  },
  {
+  "id": 211,
+  "from": 8937,
+  "to": 8948,
+  "section": 75,
+  "date": "BS-earlier",
+  "prec": "inferred",
+  "mode": "mixed",
+  "nested_in_scene": true,
+  "label": "Orin at fifteen and the smuggled porn video: Himself asks him, as a father, to wait",
+  "date_source": "first generation of E.T.A. players, Orin about fifteen; the Viewing Rooms still had broadcast TV and magnetic VCRs, and Schtitt didn't yet have deLint",
+  "note": "Hal recalling what Orin told him",
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "timeline"
+ },
+ {
   "from": 1669,
   "to": 1717,
   "date": "BS-1960-winter",
@@ -320,6 +342,78 @@
   "lane": "timeline"
  },
  {
+  "id": 205,
+  "from": 8680,
+  "to": 8721,
+  "section": 75,
+  "date": "YW",
+  "prec": "inferred",
+  "mode": "mixed",
+  "nested_in_scene": true,
+  "continues_from": 203,
+  "label": "Pamela Hoffman-Jeep, Gately's swooning 'Night-Errand' girl, explains Gwendine O'Shay's backwards Yale-Brown bet; Fackelmann pockets Eighties Bill's skeet, and Gately joins him at Mt. Dilaudid",
+  "date_source": "the same bail period as passage 203: Gately is not yet at Billerica, out on bail Sorkin bonded (para 8757); the St. E.'s frame puts the binge 'over four years' before the hospital (para 8765)",
+  "date_conflict": "para 8544 puts Gately's last school September (age 17) in 'that last September of Unsubsidized Time', but paras 8626-8650 have him working for Sorkin from 18 to 23 and weeping at 'the last New Year's Eve of Unsubsidized Time' four years after his mother's stroke",
+  "note": "memory from the hospital bed; para 8692 returns briefly to the St. E.'s frame",
+  "span": "year",
+  "sort_key": [
+   1,
+   1,
+   99,
+   99
+  ],
+  "bucket": "Y.W.",
+  "lane": "timeline"
+ },
+ {
+  "id": 208,
+  "from": 8730,
+  "to": 8770,
+  "section": 75,
+  "date": "YW",
+  "prec": "inferred",
+  "mode": "scene",
+  "nested_in_scene": true,
+  "continues_from": 205,
+  "label": "The binge: Kite flees, 'That's a goddamn lie,' Lake Urine, the phone and buzzer ignored; P.H.-J. at the intercom as the floor takes Gately down",
+  "date_source": "the same bail period as passage 203: Gately is not yet at Billerica, out on bail Sorkin bonded (para 8757); the St. E.'s frame puts the binge 'over four years' before the hospital (para 8765)",
+  "date_conflict": "para 8544 puts Gately's last school September (age 17) in 'that last September of Unsubsidized Time', but paras 8626-8650 have him working for Sorkin from 18 to 23 and weeping at 'the last New Year's Eve of Unsubsidized Time' four years after his mother's stroke",
+  "note": "para 8765 cuts to the St. E.'s frame: the fever climbs and the heart monitor trips an alarm at the nurses' station",
+  "span": "year",
+  "sort_key": [
+   1,
+   1,
+   99,
+   99
+  ],
+  "bucket": "Y.W.",
+  "lane": "timeline"
+ },
+ {
+  "id": 220,
+  "from": 9080,
+  "to": 9131,
+  "section": 76,
+  "date": "YW",
+  "prec": "inferred",
+  "mode": "scene",
+  "nested_in_scene": true,
+  "continues_from": 208,
+  "label": "Dawn: Bobby C breaks in with his party; Fackelmann's eyes sewn open; Gately shot up with Sunshine and comes to on the beach",
+  "date_source": "the same bail period as passage 203: Gately is not yet at Billerica, out on bail Sorkin bonded (para 8757); the St. E.'s frame puts the binge 'over four years' before the hospital (para 8765)",
+  "date_conflict": "para 8544 puts Gately's last school September (age 17) in 'that last September of Unsubsidized Time', but paras 8626-8650 have him working for Sorkin from 18 to 23 and weeping at 'the last New Year's Eve of Unsubsidized Time' four years after his mother's stroke",
+  "note": "last passage of the novel",
+  "span": "year",
+  "sort_key": [
+   1,
+   1,
+   99,
+   99
+  ],
+  "bucket": "Y.W.",
+  "lane": "timeline"
+ },
+ {
   "from": 228,
   "to": 323,
   "date": "YTMP-04-01",
@@ -337,6 +431,28 @@
   "bucket": "Y.T.M.P. 04-01",
   "lane": "timeline",
   "span": "day"
+ },
+ {
+  "id": 217,
+  "from": 9053,
+  "to": 9067,
+  "section": 76,
+  "date": "YTMP",
+  "prec": "span",
+  "mode": "expository",
+  "nested_in_scene": true,
+  "label": "The E.T.A. saga of Barry Loach: his brother's lost faith, the 'touch me' challenge at Park Street, and Mario's handshake",
+  "date_source": "after the eldest Loach son's death in the Brazilian action of Y.T.M.P.; before Himself's death in Y.T.S.D.B. (he is filming when Mario, fourteen, shakes Loach's hand)",
+  "note": "the challenge runs about nine months",
+  "span": "year",
+  "sort_key": [
+   1,
+   2,
+   99,
+   99
+  ],
+  "bucket": "Y.T.M.P.",
+  "lane": "undated"
  },
  {
   "from": 366,
@@ -2704,16 +2820,126 @@
  {
   "id": 204,
   "from": 8659,
-  "to": 8670,
+  "to": 8679,
   "section": 75,
-  "label": "Gately in gray P.M. light: the gorgeous R.N. and young Dr. Pressburger assemble a halo brace on the empty bed",
+  "label": "Gately in gray P.M. light: the gorgeous R.N. and young Dr. Pressburger assemble a halo brace on the empty bed; no pen to ask for a pen; late-day dread",
   "date": "YDAU-11-19",
   "prec": "inferred",
   "time": "afternoon",
   "mode": "scene",
   "continues_from": 197,
   "date_source": "inferred from the weather sequence: McDade and Diehl say snow is predicted 'maybe as early as tonight', sleet starts that P.M., and Hal's V.R.5 morning and the State House meeting (header: 20 Nov) are already in the blizzard; Gately puts his surgery 'four and eight days ago' (shot 11-11)",
-  "note": "continues past p.920; extend later",
+  "note": "memories of Fackelmann and the M.P.'s mustache surface mid-para 8659; ends as the Fackelmann's-demise memories begin (para 8680)",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   19
+  ],
+  "bucket": "Y.D.A.U. 11-19",
+  "lane": "timeline"
+ },
+ {
+  "id": 206,
+  "from": 8722,
+  "to": 8727,
+  "section": 75,
+  "date": "YDAU-11-19",
+  "prec": "inferred",
+  "mode": "scene",
+  "time": "evening",
+  "continues_from": 204,
+  "label": "Fever dreams: the bus north that never arrives; the wraith returns with a younger wraith who licks Gately's forehead; digging up a dead man's head with a sad kid",
+  "date_source": "inferred from the weather sequence: McDade and Diehl say snow is predicted 'maybe as early as tonight', sleet starts that P.M., and Hal's V.R.5 morning and the State House meeting (header: 20 Nov) are already in the blizzard; Gately puts his surgery 'four and eight days ago' (shot 11-11)",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   19
+  ],
+  "bucket": "Y.D.A.U. 11-19",
+  "lane": "timeline"
+ },
+ {
+  "id": 207,
+  "from": 8728,
+  "to": 8729,
+  "section": 75,
+  "date": "YDAU-11-19",
+  "prec": "inferred",
+  "mode": "scene",
+  "label": "Leaving St. E.'s, Joelle is grabbed by a huge woman in stubbly hose who says she's in mind-boggling danger",
+  "date_source": "follows Joelle's bedside visit to Gately (passage 190)",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   19
+  ],
+  "bucket": "Y.D.A.U. 11-19",
+  "lane": "timeline"
+ },
+ {
+  "id": 209,
+  "from": 8771,
+  "to": 8819,
+  "section": 75,
+  "date": "YDAU-11-19",
+  "prec": "inferred",
+  "mode": "scene",
+  "continues_from": 207,
+  "label": "Joelle's interview ('Q.'): her two scenes in Himself's last film, the apologies over the crib-lens, the 'perfect entertainment' as a joke, and the Master buried with him",
+  "date_source": "the encounter begun outside St. E.'s in passage 207; she is released into the blizzard that night (passage 213)",
+  "note": "rendered as Joelle's answers only; the questioner's lines are 'Q.'",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   19
+  ],
+  "bucket": "Y.D.A.U. 11-19",
+  "lane": "timeline"
+ },
+ {
+  "id": 213,
+  "from": 8958,
+  "to": 8960,
+  "section": 75,
+  "date": "YDAU-11-19",
+  "prec": "inferred",
+  "mode": "scene",
+  "time": "night",
+  "continues_from": 209,
+  "label": "Joelle, let loose by the feds, takes one of the last trains before the T closes and finds a Sheriff's car idling at Ennet House",
+  "date_source": "same day as the interview (passage 209); the blizzard that had buried E.T.A. by 0456h on 20 Nov is under way",
+  "note": "could run past midnight into 20 Nov",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   19
+  ],
+  "bucket": "Y.D.A.U. 11-19",
+  "lane": "timeline"
+ },
+ {
+  "id": 219,
+  "from": 9076,
+  "to": 9079,
+  "section": 76,
+  "date": "YDAU-11-19",
+  "prec": "inferred",
+  "mode": "scene",
+  "time": "evening or night",
+  "continues_from": 206,
+  "label": "Gately's fever crisis: visitors, the House Manager, ice-bath orders, trying to say 'addict'; the tube comes out",
+  "date_source": "inferred from the weather sequence: McDade and Diehl say snow is predicted 'maybe as early as tonight', sleet starts that P.M., and Hal's V.R.5 morning and the State House meeting (header: 20 Nov) are already in the blizzard; Gately puts his surgery 'four and eight days ago' (shot 11-11)",
+  "note": "the fever climbing since para 8765; could run into 20 Nov. Ends mid-para 9079, where Gately 'wakes' into the Fackelmann memory",
   "span": "day",
   "sort_key": [
    1,
@@ -2874,6 +3100,71 @@
   "lane": "timeline"
  },
  {
+  "id": 210,
+  "from": 8820,
+  "to": 8936,
+  "section": 75,
+  "date": "YDAU-11-20",
+  "prec": "inferred",
+  "mode": "mixed",
+  "time": "morning, after breakfast",
+  "continues_from": 200,
+  "label": "Hal, first person, back in his room: Mario and Coyle on Stice's bed bolted to the ceiling; Accomplice!; the blizzard on the Disseminations; Weston memories; deciding he'd rather not play",
+  "date_source": "inferred: same blizzard as the 20 Nov State House transcript; Hal drove back from Natick 'on Tuesday' and missed Wednesday's run; 'twenty days to go' of the thirty-day hiatus agreed 11-10/11",
+  "note": "digressions: the Accomplice! synopsis (8874-8883), the B.S. 1998 blizzard in the Academy's first months (8893-8894), and Weston-house memories interleaved with the present (8896-8928)",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   20
+  ],
+  "bucket": "Y.D.A.U. 11-20",
+  "lane": "timeline"
+ },
+ {
+  "id": 212,
+  "from": 8949,
+  "to": 8957,
+  "section": 75,
+  "date": "YDAU-11-20",
+  "prec": "inferred",
+  "mode": "scene",
+  "time": "morning",
+  "continues_from": 210,
+  "label": "Hal on the Lindisfarne carpet as John Wayne looks in at the door; the Moms and Wayne",
+  "date_source": "inferred: same blizzard as the 20 Nov State House transcript; Hal drove back from Natick 'on Tuesday' and missed Wednesday's run; 'twenty days to go' of the thirty-day hiatus agreed 11-10/11",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   20
+  ],
+  "bucket": "Y.D.A.U. 11-20",
+  "lane": "timeline"
+ },
+ {
+  "id": 216,
+  "from": 9037,
+  "to": 9052,
+  "section": 76,
+  "date": "YDAU-11-20",
+  "prec": "header",
+  "mode": "scene",
+  "time": "before the Fundraiser exhibition",
+  "label": "The locker room before the Fundraiser: rituals and rumors, O.P.L. returns, Loach tapes Hal's ankle while Hal says strange things",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   20
+  ],
+  "bucket": "Y.D.A.U. 11-20",
+  "lane": "timeline"
+ },
+ {
   "from": 2944,
   "to": 2968,
   "date": "YDAU-11",
@@ -2929,6 +3220,68 @@
   "bucket": "Y.D.A.U. 11",
   "lane": "timeline",
   "span": "month"
+ },
+ {
+  "id": 214,
+  "from": 8961,
+  "to": 8976,
+  "section": 75,
+  "date": "YDAU-11",
+  "prec": "inferred",
+  "mode": "scene",
+  "time": "lunchtime",
+  "label": "Round-robin lunchtime meeting, seen through Joelle's veil: Mikey and the restraining order, the kid's cast, the apology refused",
+  "date_source": "Joelle is sober and attending meetings in Nov Y.D.A.U.; no day given",
+  "note": "nothing places it relative to the blizzard; Mikey's 'yesterday' has a lawn to park on, not snow",
+  "span": "month",
+  "sort_key": [
+   1,
+   8,
+   11,
+   99
+  ],
+  "bucket": "Y.D.A.U. 11",
+  "lane": "timeline"
+ },
+ {
+  "id": 215,
+  "from": 8977,
+  "to": 9033,
+  "section": 75,
+  "date": "YDAU-11",
+  "prec": "inferred",
+  "mode": "scene",
+  "label": "The Suffolk County A.D.A. visits Pat Montesian: Tooty's brushing, Phob-Comp-Anon, and the amend he can't bring himself to make to Gately",
+  "date_source": "after Gately's shooting (11 Nov); the A.D.A. has been 'up at Saint Elizabeth's off and on for three days'",
+  "span": "month",
+  "sort_key": [
+   1,
+   8,
+   11,
+   99
+  ],
+  "bucket": "Y.D.A.U. 11",
+  "lane": "timeline"
+ },
+ {
+  "id": 218,
+  "from": 9068,
+  "to": 9075,
+  "section": 76,
+  "date": "YDAU-11",
+  "prec": "inferred",
+  "mode": "scene",
+  "label": "Orin wakes inside a giant inverted tumbler; the 'Swiss' Subject and the A.F.R. demand Where Is The Master Buried, and the roaches come in",
+  "date_source": "after Orin's 11 Nov (M.S.T.) encounter with the 'Swiss' hand-model (passage 138), now revealed as Luria P\u2014\u2014\u2014; no day given",
+  "span": "month",
+  "sort_key": [
+   1,
+   8,
+   11,
+   99
+  ],
+  "bucket": "Y.D.A.U. 11",
+  "lane": "timeline"
  },
  {
   "from": 192,

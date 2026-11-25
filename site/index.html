@@ -82,10 +82,9 @@ input[type=number]{width:5em;padding:.22rem .4rem;background:var(--card);
   padding:.15rem .2rem 0;letter-spacing:.03em}
 
 /* ---------- layout ---------- */
-main{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,330px);
-  gap:1.6rem;padding:1.2rem 1.2rem 4rem;align-items:start;max-width:1500px;margin:0 auto}
-@media(max-width:1180px){main{grid-template-columns:minmax(0,1fr) minmax(0,320px)}nav#toc{display:none}}
-@media(max-width:820px){main{grid-template-columns:1fr}}
+main{display:grid;grid-template-columns:200px minmax(0,1fr);
+  gap:1.6rem;padding:1.2rem 1.2rem 4rem;align-items:start;max-width:1200px;margin:0 auto}
+@media(max-width:820px){main{grid-template-columns:1fr}nav#toc{display:none}}
 
 /* ---------- toc ---------- */
 nav#toc{position:sticky;top:calc(var(--hdr,150px) + 14px);max-height:calc(100vh - var(--hdr,150px) - 30px);
@@ -158,14 +157,9 @@ sup.en{color:var(--accent);font-size:.68em;margin-left:.1em;cursor:help;
 .hid .bar i{display:block;height:100%;background:var(--accent)}
 .empty{color:var(--dim);font-style:italic;padding:2rem 0;text-align:center}
 
-/* ---------- aside ---------- */
-aside{position:sticky;top:calc(var(--hdr,150px) + 14px);max-height:calc(100vh - var(--hdr,150px) - 30px);
-  overflow:auto;scrollbar-width:thin;padding-right:.2rem}
-aside h2{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;
-  color:var(--faint);margin:0 0 .6rem;font-weight:600}
-aside .bhead b{font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-aside .p .pg{min-width:0}
-@media(max-width:820px){aside{position:static;max-height:none}}
+/* ---------- a year's undated passages ---------- */
+.bucket.und{border-top:1px dashed var(--line);padding-top:.8rem}
+.bucket.und .bhead b{color:var(--dim);font-style:italic;font-weight:500}
 
 .kbd{font-size:.68rem;color:var(--faint);margin-left:.3rem}
 kbd{font:inherit;border:1px solid var(--line);border-radius:3px;padding:0 .3rem;
@@ -197,10 +191,6 @@ kbd{font:inherit;border:1px solid var(--line);border-radius:3px;padding:0 .3rem;
 <main>
   <nav id="toc"></nav>
   <div id="timeline"></div>
-  <aside>
-    <h2>Passages with no fixed date</h2>
-    <div id="undated"></div>
-  </aside>
 </main>
 <script>
 let D=null,POS=790,Q='';
@@ -272,7 +262,7 @@ function yearOf(b){
   // key = [era, year, month, day]
   const [era,yr]=b.key;
   if(era===0)return {id:'bs',abbr:'B.S.',full:'Before Subsidization',ord:-1e6+ (yr===99?0:yr)};
-  if(era===9)return {id:'none',abbr:'No date',full:'',ord:1e9};
+  if(era===9)return {id:'none',abbr:'No date',full:'not placed in story time',ord:1e9};
   const abbr=b.bucket.split(/[ (]/)[0];
   const y=YEARS[abbr]||{};
   return {id:'y'+yr,abbr,full:y.name||'',ord:yr};
@@ -360,32 +350,33 @@ function render(){
   }
   MODES.forEach(m=>$('ct-'+m).textContent=counts[m]);
 
-  // group timeline buckets by year
+  // group by year; a year's undated passages come last, as an "Undated" subsection
   const years=[];
-  for(const x of tl){
+  for(const x of [...tl,...un]){
     const y=yearOf(x.b);
     let g=years.find(g=>g.id===y.id);
     if(!g){g={...y,buckets:[]};years.push(g)}
     g.buckets.push(x);
   }
+  years.sort((a,c)=>a.ord-c.ord);   // a year with only undated passages still sorts into place
   const bid=b=>'b'+b.key.join('_');
-  const bucketBox=({b,ps},inAside)=>{
-    const l=bucketLabel(b);
-    return `<section class="bucket" id="${bid(b)}"><div class="bhead">
-      <b>${esc(l.main)}</b>${l.sub&&!inAside?`<span class="wd">${esc(l.sub)}</span>`:''}
-      ${b.span!=='day'&&!inAside?`<span class="band">${b.span}</span>`:''}
-      <span class="rule"></span><span class="n">${inAside?ps.length:plural(ps.length,'passage')}</span></div>
+  const label=b=>b.lane==='timeline'?bucketLabel(b):{main:'Undated',sub:''};
+  const bucketBox=({b,ps})=>{
+    const und=b.lane!=='timeline',l=label(b);
+    return `<section class="bucket${und?' und':''}" id="${bid(b)}"><div class="bhead">
+      <b>${esc(l.main)}</b>${l.sub?`<span class="wd">${esc(l.sub)}</span>`:''}
+      ${b.span!=='day'&&!und?`<span class="band">${b.span}</span>`:''}
+      <span class="rule"></span><span class="n">${plural(ps.length,'passage')}</span></div>
       ${ps.map(passageHTML).join('')}</section>`};
   $('timeline').innerHTML=years.map(g=>`<div class="year" id="${g.id}">
       <div class="yhead"><h2>${esc(g.abbr)}</h2><span class="full">${esc(g.full)}</span>
       <span class="ct">${plural(g.buckets.reduce((a,x)=>a+x.ps.length,0),'passage')} · ${g.buckets.length} ${g.buckets.length>1?'entries':'entry'}</span></div>
-      ${g.buckets.map(x=>bucketBox(x,false)).join('')}</div>`).join('')
+      ${g.buckets.map(bucketBox).join('')}</div>`).join('')
     ||`<p class="empty">${Q?'No passages match your search.':'Nothing revealed yet — move the slider forward.'}</p>`;
-  $('undated').innerHTML=un.map(x=>bucketBox(x,true)).join('')||'<p class="empty">—</p>';
 
   $('toc').innerHTML='<h2>Story order</h2>'+years.map(g=>
     `<div class="yr"><a href="#${g.id}" style="padding:0;border:0;color:inherit">${esc(g.abbr)}</a><small>${g.buckets.reduce((a,x)=>a+x.ps.length,0)}</small></div>`+
-    g.buckets.map(({b,ps})=>{const l=bucketLabel(b);
+    g.buckets.map(({b,ps})=>{const l=label(b);
       return `<a href="#${bid(b)}" data-t="${bid(b)}">${esc(l.main)}<span>${ps.length}</span></a>`}).join('')).join('');
 
   const n=tl.reduce((a,x)=>a+x.ps.length,0)+un.reduce((a,x)=>a+x.ps.length,0);

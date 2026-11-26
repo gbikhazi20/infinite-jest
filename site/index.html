@@ -51,20 +51,17 @@ h1 em{font-style:italic;text-transform:none;letter-spacing:0;font-family:"Iowan 
 .search svg{position:absolute;left:.45rem;top:50%;transform:translateY(-50%);
   width:.85rem;height:.85rem;stroke:var(--faint);fill:none;stroke-width:2}
 
-.ctl{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-top:.55rem}
-.ctl label{font-size:.76rem;color:var(--dim);letter-spacing:.04em;text-transform:uppercase}
 input[type=number]{width:5em;padding:.22rem .4rem;background:var(--card);
   color:var(--fg);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:.85rem;
   text-align:right}
-.ctl .legend{margin-left:auto}
-.legend{display:flex;gap:.25rem;flex-wrap:wrap;align-items:center}
+.legend{display:flex;flex-direction:column;gap:.25rem}
 .chip{display:inline-flex;align-items:center;gap:.4rem;font-size:.74rem;
   padding:.18rem .6rem .18rem .5rem;border:1px solid var(--line);border-radius:99px;
   color:var(--dim);background:var(--card);transition:all .12s}
 .chip:hover{color:var(--fg)}
 .chip.on{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
 .chip .sw{width:.55rem;height:.55rem;border-radius:50%}
-.chip .ct{color:var(--faint);font-size:.68rem}
+.chip .ct{color:var(--faint);font-size:.68rem;margin-left:auto}
 .chip.off .sw{opacity:.25}
 
 #vizwrap{position:relative;margin-top:.45rem}
@@ -82,13 +79,29 @@ input[type=number]{width:5em;padding:.22rem .4rem;background:var(--card);
 /* ---------- layout ---------- */
 main{display:grid;grid-template-columns:200px minmax(0,1fr);
   gap:1.6rem;padding:1.2rem 1.2rem 4rem;align-items:start;max-width:1200px;margin:0 auto}
-@media(max-width:820px){main{grid-template-columns:1fr}nav#toc{display:none}}
 
-/* ---------- toc ---------- */
-nav#toc{position:sticky;top:calc(var(--hdr,150px) + 14px);max-height:calc(100vh - var(--hdr,150px) - 30px);
-  overflow:auto;font-size:.78rem;padding-right:.4rem;scrollbar-width:thin}
-nav#toc h2{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);
+/* ---------- left column: position + filters, then story order ---------- */
+#side{position:sticky;top:calc(var(--hdr,150px) + 14px);max-height:calc(100vh - var(--hdr,150px) - 30px);
+  display:flex;flex-direction:column;gap:1rem;min-height:0}
+#side h2{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);
   margin:0 0 .5rem;font-weight:600}
+#ctl{display:flex;flex-direction:column;gap:1rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+#ctl .pos{display:flex;align-items:center;gap:.3rem;color:var(--dim);font-size:.85rem}
+nav#toc{flex:1;min-height:0;overflow:auto;font-size:.78rem;padding-right:.4rem;scrollbar-width:thin}
+
+/* phones: no column; position + filters become one row above the list that
+   scrolls sideways if it has to, and Story order is hidden */
+@media(max-width:820px){
+  main{grid-template-columns:minmax(0,1fr);gap:1rem}
+  #side{position:static;max-height:none;min-width:0}
+  nav#toc{display:none}
+  #ctl{flex-direction:row;align-items:center;gap:.5rem;overflow-x:auto;scrollbar-width:none;
+    padding-bottom:.8rem}
+  #ctl h2{display:none}
+  #ctl>div{flex:none}
+  .legend{flex-direction:row;flex-wrap:nowrap}
+  .chip{flex:none}
+}
 nav#toc .yr{margin:.65rem 0 .2rem;font-weight:600;color:var(--fg);display:flex;gap:.4rem;align-items:baseline}
 nav#toc .yr small{color:var(--faint);font-weight:400;font-size:.68rem}
 nav#toc .yr:first-of-type{margin-top:0}
@@ -175,16 +188,18 @@ kbd{font:inherit;border:1px solid var(--line);border-radius:3px;padding:0 .3rem;
       <button class="btn" id="collapse">Collapse</button>
     </div>
   </div>
-  <div class="ctl">
-    <label for="num">Reading position, p.</label>
-    <input type="number" id="num" min="3" max="790" value="790" title="or drag across the chart; ←/→ step a page">
-    <div class="legend" id="legend"></div>
-  </div>
   <div id="vizwrap"><canvas id="viz"></canvas><div id="tip"></div></div>
   <div class="axis"><span>← each dot is a passage, placed by the page it appears on; height is where it falls in story time. Drag across it to move your reading position; click a dot to jump to it.</span><span>p.1 → p.981</span></div>
 </header>
 <main>
-  <nav id="toc"></nav>
+  <div id="side">
+    <div id="ctl">
+      <div><h2><label for="num">Reading position</label></h2>
+        <div class="pos">p.<input type="number" id="num" min="3" max="790" value="790" title="or drag across the chart; ←/→ step a page"></div></div>
+      <div><h2>Show</h2><div class="legend" id="legend"></div></div>
+    </div>
+    <nav id="toc"></nav>
+  </div>
   <div id="timeline"></div>
 </main>
 <script>

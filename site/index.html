@@ -211,7 +211,7 @@ kbd{font:inherit;border:1px solid var(--line);border-radius:3px;padding:0 .3rem;
   <div id="side">
     <div id="ctl">
       <div><h2><label for="num">Reading position</label></h2>
-        <div class="pos">p.<input type="number" id="num" min="3" max="790" value="790" title="or drag across the chart; ←/→ step a page"></div></div>
+        <div class="pos">p.<input type="number" id="num" min="3" max="790" value="120" title="or drag across the chart; ←/→ step a page"></div></div>
       <div><h2>Show</h2><div class="legend" id="legend"></div></div>
     </div>
     <nav id="toc"></nav>
@@ -219,7 +219,7 @@ kbd{font:inherit;border:1px solid var(--line);border-radius:3px;padding:0 .3rem;
   <div id="timeline"></div>
 </main>
 <script>
-let D=null,POS=790,Q='';
+let D=null,POS=120,Q='';
 const MODES=['scene','expository','mixed','reference'];
 const ON=new Set(MODES);
 const OPEN=new Set();
@@ -238,7 +238,7 @@ fetch('data.json').then(r=>r.json()).then(d=>{
   D=d;
   (d.years||[]).forEach(y=>YEARS[y.abbr]=y);
   const saved=+store.get('ij.pos');
-  POS=saved&&saved>=3&&saved<=d.bookmark?saved:d.bookmark;
+  POS=saved&&saved>=3&&saved<=d.bookmark?saved:120;
   const n=$('num');
   $('end-page').textContent=d.bookmark;
   n.max=d.bookmark; n.value=POS;

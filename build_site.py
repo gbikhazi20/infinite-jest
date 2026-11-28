@@ -20,6 +20,34 @@ def glue(a, b):
     return a + " " + b
 
 
+# Lettered notes occupy a separate block at the end of this edition. These
+# inclusive bounds come from the EPUB links for the indexed lettered notes.
+SUBNOTE_BOUNDS = {(324, "f"): (1906, 1908)}
+
+
+def note_ranges(p, starts, notes_end):
+    number = p["endnote"]
+    letter = p.get("subnote")
+    if letter:
+        bounds = SUBNOTE_BOUNDS.get((number, letter))
+    elif number in starts:
+        bounds = starts[number], starts.get(number + 1, notes_end) - 1
+    else:
+        bounds = None
+    first, last = p["from"], p["to"]
+    if not bounds or not bounds[0] <= first <= last <= bounds[1]:
+        raise ValueError(f"Passage {p['id']} falls outside endnote {number}{letter or ''}")
+    ranges = p.get("excerpts", [[first, last]])
+    previous = first - 1
+    for a, b in ranges:
+        if not previous < a <= b <= last:
+            raise ValueError(f"Invalid excerpt in passage {p['id']}: {a}..{b}")
+        previous = b
+    if not ranges or ranges[0][0] != first or ranges[-1][1] != last:
+        raise ValueError(f"Excerpt bounds disagree in passage {p['id']}")
+    return ranges
+
+
 def main():
     ps = json.load(open("passages.json"))
     doc = json.load(open("paragraphs.json"))
@@ -34,45 +62,84 @@ def main():
     # char-offset map (offsets computed as in calibrate.notes_offsets). Notes
     # are found in order: a paragraph opening "N." where N is the next number,
     # so a stray "39." inside a note's text is not mistaken for note 39.
-    npage, run, want = {}, 0, 1
+    npage, starts, run, want = {}, {}, 0, 1
     lo, hi = nt["clamp"]
-    for p in notes:
+    for i, p in enumerate(notes):
         m = re.match(r"(\d+)\.", p["text"])
         if m and int(m.group(1)) == want:
+            starts[want] = i
             npage[want] = round(min(max(nt["slope"] * run + nt["intercept"], lo), hi))
             want += 1
         run += len(p["text"])
 
+    notes_end = next((i for i in range(starts[want - 1] + 1, len(notes))
+                      if notes[i]["text"].startswith("a.")), len(notes))
+
+    citations = {}
+    for passage in ps:
+        if "endnote" in passage:
+            continue
+        for q in body[passage["from"]:passage["to"] + 1]:
+            for number in q["notes"]:
+                citations[number] = (passage, page(q["page"]))
+
     out, kept, dropped, joined = [], 0, 0, 0
     for p in ps:
-        paras, prev_i = [], None       # prev_i: last real paragraph seen
-        for i in range(p["from"], p["to"] + 1):
-            q = body[i]
-            if q.get("artifact") or q["header"] or not q["text"]:
+        stream = body
+        number = p.get("endnote")
+        parent = p
+        ranges = [(p["from"], p["to"])]
+        letter = p.get("subnote", "")
+        if number is not None:
+            ranges = note_ranges(p, starts, notes_end)
+            parent, reveal = citations[number]
+            if reveal > BOOKMARK:
                 continue
-            pg = page(q["page"])
-            if pg > BOOKMARK:               # hard gate: never emitted
-                dropped += 1
-                continue
-            notes = [{"n": n, "p": npage[n]} for n in q["notes"]]
-            # Stitch a wrapped line onto the paragraph it belongs to. The join
-            # never crosses the passage boundary, so a hand-placed cut holds.
-            if paras and prev_i is not None and body[prev_i].get("joins_next") \
-                    and paras[-1]["i"] == prev_i:
-                prev = paras[-1]
-                prev["t"] = glue(prev["t"], q["text"])
-                prev["n"].extend(notes)
-                prev["i"] = i                    # so the next fragment can chain
+            stream = notes
+        paras = []
+        for first, last in ranges:
+            prev_i = None       # never stitch across a gap between excerpts
+            for i in range(first, last + 1):
+                q = stream[i]
+                prose = q["text"]
+                if number is not None:
+                    if letter and i == SUBNOTE_BOUNDS[number, letter][0]:
+                        prose = prose.removeprefix(f"{letter}.").lstrip()
+                    elif i == starts[number]:
+                        prose = prose.removeprefix(f"{number}.").lstrip()
+                    prose = prose.removesuffix("(back to text)").rstrip()
+                if q.get("artifact") or (number is None and q["header"]) or not prose:
+                    continue
+                pg = reveal if number is not None else page(q["page"])
+                if pg > BOOKMARK:               # hard gate: never emitted
+                    dropped += 1
+                    continue
+                refs = [] if number is not None else [{"n": n, "p": npage[n]} for n in q["notes"]]
+                # Stitch a wrapped line onto the paragraph it belongs to. The join
+                # never crosses the passage boundary, so a hand-placed cut holds.
+                if paras and prev_i is not None and stream[prev_i].get("joins_next") \
+                        and paras[-1]["i"] == prev_i:
+                    prev = paras[-1]
+                    prev["t"] = glue(prev["t"], prose)
+                    prev["n"].extend(refs)
+                    prev["i"] = i                    # so the next fragment can chain
+                    prev_i = i
+                    joined += 1
+                    continue
+                if first != p["from"] and prev_i is None:
+                    prose = "[…] " + prose
+                paras.append({"i": i, "p": pg, "t": prose, "n": refs})
                 prev_i = i
-                joined += 1
-                continue
-            paras.append({"i": i, "p": pg, "t": q["text"], "n": notes})
-            prev_i = i
-            kept += 1
+                kept += 1
+        if number is not None:
+            for q in paras:
+                q["t"] = q["t"].removesuffix("(back to text)").rstrip()
         if not paras:
             continue
         out.append({
-            "id": p["id"], "sec": p["section"], "label": p["label"],
+            **({"endnote": number, "cited_by": parent["id"]} if number is not None else {}),
+            **({"subnote": letter} if letter else {}),
+            "id": p["id"], "sec": parent["section"], "label": p["label"],
             "date": p["date"], "prec": p["prec"], "mode": p["mode"],
             "bucket": p["bucket"], "lane": p["lane"], "span": p["span"],
             "key": p["sort_key"], "time": p.get("time"),

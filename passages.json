@@ -20,6 +20,86 @@
   "span": "month"
  },
  {
+  "id": 240,
+  "endnote": 101,
+  "from": 449,
+  "to": 451,
+  "date": "BS-autumn",
+  "prec": "inferred",
+  "mode": "scene",
+  "label": "On an early movie date, Orin compliments Joelle and she punches his arm",
+  "date_source": "The note puts it among their earliest dates. Body paragraphs 2873\u20132881 place their first conversation on Columbus Day and their move into a co-op by the end of Orin's freshman fall, before Subsidization.",
+  "span": "month",
+  "sort_key": [
+   0,
+   99,
+   10,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "timeline"
+ },
+ {
+  "id": 231,
+  "endnote": 3,
+  "from": 3,
+  "to": 4,
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "label": "Rickey shows Hal and Mario his vest trick in Weston",
+  "date_source": "The note places the trick in the brothers' Weston childhood. Pemulis explains it years later.",
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 234,
+  "endnote": 51,
+  "from": 303,
+  "to": 304,
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "label": "Avril helps found the Militant Grammarians of Massachusetts",
+  "date_source": "The founding follows Avril's ignored letters and complaints and predates the convention linked to the B.S. 1997 riots in note 24, paragraphs 71\u201373. Subnote 110c identifies her co-founders as local friends and colleagues.",
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 237,
+  "endnote": 76,
+  "from": 346,
+  "to": 348,
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "label": "Specialists reassess young Hal, who later competes in Battle of the Books",
+  "date_source": "The Brandeis reassessment belongs to Hal's toddler years. The note places the later Weston school competitions in the early B.S. 1990s.",
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
   "from": 379,
   "to": 385,
   "date": "BS-earlier",
@@ -39,6 +119,196 @@
   "span": "year"
  },
  {
+  "id": 246,
+  "endnote": 162,
+  "from": 961,
+  "to": 961,
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "label": "A frightening Nunhagen ad makes nine-year-old Hal take aspirin compulsively",
+  "date_source": "The note gives Hal's age and says his ears rang for almost a week. Body paragraphs 3768\u20133789 place the campaign in the years before Subsidization.",
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 249,
+  "endnote": 204,
+  "label": "An Alberta mogul buys Acme after the Blammo Cigar tragedies",
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "date_source": "The takeover is more than a decade before the Y.D.A.U. Antitoi shop scene and follows the events involving Bruce Green\u2019s father (body 5398\u20135399).",
+  "from": 1039,
+  "to": 1039,
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 252,
+  "endnote": 218,
+  "label": "Automakers buy the rights to Jim\u2019s wide-angle mirrors",
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "date_source": "The note calls this Jim\u2019s first substantial optical payday. Body paragraphs 598\u2013599 trace his patent fortune to the career that preceded the academy.",
+  "from": 1075,
+  "to": 1077,
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 255,
+  "endnote": 249,
+  "label": "Young Gately cleans up after his mother\u2019s drinking",
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "date_source": "Gately remembers caring for his mother throughout his North Shore childhood, before Subsidized Time.",
+  "from": 1222,
+  "to": 1222,
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 265,
+  "endnote": 269,
+  "from": 1258,
+  "to": 1260,
+  "label": "Marlon Bain meets Orin and grows close to the Incandenzas after losing his parents",
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "date_source": "Bain puts their meeting in Boys\u2019 10s and the helicopter crash before his enrollment in E.T.A.\u2019s first class. Body paragraph 598 places the academy\u2019s opening before Subsidization.",
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 266,
+  "endnote": 269,
+  "from": 1286,
+  "to": 1289,
+  "label": "Bain and Orin leave Hal and Mario unsupervised in Weston",
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "scene",
+  "date_source": "Bain remembers an afternoon at the Weston house when Hal and Mario were toddlers. Avril questions Orin that evening.",
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 267,
+  "endnote": 269,
+  "from": 1290,
+  "to": 1309,
+  "excerpts": [
+   [
+    1290,
+    1296
+   ],
+   [
+    1306,
+    1309
+   ]
+  ],
+  "label": "S. Johnson dies, Orin lies to Avril, and she privately mourns the dog",
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "scene",
+  "date_source": "Bain remembers an August weekday just after Orin got his license. Hal was in Boys\u2019 10s and Jim was alive. Body passage 70 places Orin\u2019s later departure from junior tennis before Subsidization. Note 110 and body passage 167 record other accounts of the dog and Orin\u2019s story.",
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 257,
+  "endnote": 301,
+  "label": "Noreen Lace-Forch\u00e9 makes consumer InterLace cartridges read-only",
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "date_source": "Hal\u2019s account puts InterLace\u2019s rise around the turn of the millennium (body 3769\u20133812). A first-generation InterLace viewer is in use by the last New Year\u2019s Eve of Unsubsidized Time (body 8647).",
+  "from": 1362,
+  "to": 1364,
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
+  "id": 270,
+  "endnote": 304,
+  "from": 1419,
+  "to": 1419,
+  "label": "Train-game oral history remembers Bernard Wayne refusing to jump",
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "date_source": "The article Struck copies describes the cult\u2019s tournaments as B.S. at paragraph 1431. Its oral history gives neither a year for the round nor a date for Bernard\u2019s later drowning.",
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
+ },
+ {
   "from": 1506,
   "to": 1522,
   "date": "BS-earlier",
@@ -56,6 +326,26 @@
   "bucket": "Before Subsidization, undated",
   "lane": "undated",
   "span": "year"
+ },
+ {
+  "id": 261,
+  "endnote": 369,
+  "label": "Gately kills a debtor while collecting for Whitey Sorkin",
+  "date": "BS-earlier",
+  "prec": "era",
+  "mode": "expository",
+  "date_source": "The note places the killing during Gately\u2019s work as a collector (body 8624\u20138640), well before the DuPlessis burglary. This follows passage 201\u2019s placement of the Twin Towers work before Subsidized Time, though Gately\u2019s accounts differ on the timing of that period.",
+  "from": 1755,
+  "to": 1756,
+  "span": "year",
+  "sort_key": [
+   0,
+   99,
+   99,
+   99
+  ],
+  "bucket": "Before Subsidization, undated",
+  "lane": "undated"
  },
  {
   "from": 2810,
@@ -319,6 +609,72 @@
   "span": "month"
  },
  {
+  "id": 235,
+  "endnote": 60,
+  "from": 318,
+  "to": 319,
+  "date": "BS-1997",
+  "prec": "year",
+  "mode": "expository",
+  "label": "The M.I.T. Language Riots gut the old Stratton Student Center",
+  "date_source": "Note 60 puts the riots twelve years before the Y.D.A.U. broadcast. Note 24, paragraphs 71\u201373, gives B.S. 1997 and links them to the convention at which Avril debated Steven Pinker.",
+  "span": "year",
+  "sort_key": [
+   0,
+   1997,
+   99,
+   99
+  ],
+  "bucket": "B.S. 1997",
+  "lane": "timeline"
+ },
+ {
+  "id": 263,
+  "endnote": 145,
+  "from": 903,
+  "to": 925,
+  "excerpts": [
+   [
+    903,
+    904
+   ],
+   [
+    907,
+    907
+   ],
+   [
+    912,
+    913
+   ],
+   [
+    915,
+    915
+   ],
+   [
+    917,
+    917
+   ],
+   [
+    923,
+    925
+   ]
+  ],
+  "label": "Jim and his collaborators launch the Found Drama hoax",
+  "date": "YW",
+  "prec": "inferred",
+  "mode": "expository",
+  "date_source": "Orin dates the beginnings of Found Drama by the films Jim had already made. The filmography and the account of the hoax place its start around the Year of the Whopper.",
+  "span": "year",
+  "sort_key": [
+   1,
+   1,
+   99,
+   99
+  ],
+  "bucket": "Y.W.",
+  "lane": "timeline"
+ },
+ {
   "id": 203,
   "from": 8652,
   "to": 8658,
@@ -433,6 +789,26 @@
   "span": "day"
  },
  {
+  "id": 264,
+  "endnote": 234,
+  "from": 1122,
+  "to": 1124,
+  "label": "Avril leads the grammarians\u2019 Orange Crush protests and represents herself in court",
+  "date": "YTMP",
+  "prec": "year",
+  "mode": "expository",
+  "date_source": "Orin places the campaign in the year before Jim\u2019s death. Body paragraphs 2833 and 7600 give the date of his death as April 1 Y.T.S.D.B.",
+  "span": "year",
+  "sort_key": [
+   1,
+   2,
+   99,
+   99
+  ],
+  "bucket": "Y.T.M.P.",
+  "lane": "undated"
+ },
+ {
   "id": 217,
   "from": 9053,
   "to": 9067,
@@ -455,6 +831,66 @@
   "lane": "undated"
  },
  {
+  "id": 238,
+  "endnote": 80,
+  "from": 354,
+  "to": 357,
+  "date": "YTSDB-03",
+  "prec": "inferred",
+  "mode": "expository",
+  "label": "On his way to film Joelle, Jim sees a name reappear on the Volvo window",
+  "date_source": "Joelle ties the incident to the shoot. Bain relays Orin's account that it occurred in the days before Jim's death on April 1 Y.T.S.D.B. (note 269, paragraphs 1269\u20131273, and body paragraph 2833). The name and exact day are unknown.",
+  "span": "month",
+  "sort_key": [
+   1,
+   3,
+   3,
+   99
+  ],
+  "bucket": "Y.T.S.D.B. 03",
+  "lane": "timeline"
+ },
+ {
+  "id": 232,
+  "endnote": 24,
+  "from": 243,
+  "to": 247,
+  "date": "YTSDB-04-01",
+  "prec": "day",
+  "mode": "reference",
+  "label": "Jim dies during post-production of his last Entertainment",
+  "date_source": "The filmography places his death during post-production. Body paragraph 2833 dates it to April 1 Y.T.S.D.B. Archivists disagree about the film's completion, release and relation to the previous version.",
+  "span": "day",
+  "sort_key": [
+   1,
+   3,
+   4,
+   1
+  ],
+  "bucket": "Y.T.S.D.B. 04-01",
+  "lane": "timeline"
+ },
+ {
+  "id": 245,
+  "endnote": 160,
+  "from": 957,
+  "to": 959,
+  "date": "YTSDB-04",
+  "prec": "month",
+  "mode": "expository",
+  "label": "Jim's special lenses and cartridge masters are buried with him",
+  "date_source": "Body paragraph 8617 places the funeral on April 5 or 6. Body paragraph 2833 dates Jim's death to April 1 Y.T.S.D.B. Subnote 160a locates the burial in the Mondragon family plot in St. Adalbert.",
+  "span": "month",
+  "sort_key": [
+   1,
+   3,
+   4,
+   99
+  ],
+  "bucket": "Y.T.S.D.B. 04",
+  "lane": "timeline"
+ },
+ {
   "from": 366,
   "to": 378,
   "date": "YTSDB",
@@ -472,6 +908,126 @@
   "bucket": "Y.T.S.D.B.",
   "lane": "undated",
   "span": "year"
+ },
+ {
+  "id": 268,
+  "endnote": 304,
+  "from": 1384,
+  "to": 1385,
+  "label": "A broadcast reports the deaths of Gilles Duceppe and his aide",
+  "date": "YPW-05-03",
+  "prec": "inferred",
+  "mode": "reference",
+  "date_source": "The report quoted in Struck\u2019s research says they died the previous night. Its CBC/PATH\u00c9 citation at 1880 is dated May 4 Y.P.W. May 3 assumes the report was broadcast that day.",
+  "span": "day",
+  "sort_key": [
+   1,
+   4,
+   5,
+   3
+  ],
+  "bucket": "Y.P.W. 05-03",
+  "lane": "timeline"
+ },
+ {
+  "id": 242,
+  "endnote": 123,
+  "from": 839,
+  "to": 858,
+  "date": "YPW",
+  "prec": "inferred",
+  "mode": "mixed",
+  "label": "Pemulis dictates the Eschaton math and Hal adds comments to the transcription",
+  "date_source": "Body paragraphs 3068\u20133069 date Hal's writing of the Eschaton rulebook and its appendices to Y.P.W. The note stages the dictation without separately dating it.",
+  "span": "year",
+  "sort_key": [
+   1,
+   4,
+   99,
+   99
+  ],
+  "bucket": "Y.P.W.",
+  "lane": "timeline"
+ },
+ {
+  "id": 262,
+  "endnote": 110,
+  "from": 475,
+  "to": 495,
+  "label": "Avril writes to Orin about E.T.A. and her campaign for \u201cfewer\u201d",
+  "date": "YWQMD-06-20",
+  "prec": "day",
+  "mode": "reference",
+  "date_source": "Avril dates her letter June 20 Y.W.Q.M.D. The typical form reply that follows has no date.",
+  "span": "day",
+  "sort_key": [
+   1,
+   5,
+   6,
+   20
+  ],
+  "bucket": "Y.W.Q.M.D. 06-20",
+  "lane": "timeline"
+ },
+ {
+  "id": 251,
+  "endnote": 215,
+  "label": "Social workers visit E.T.A. after a student reports the disciplinary drills",
+  "date": "YWQMD",
+  "prec": "year",
+  "mode": "expository",
+  "date_source": "The academy legend explicitly dates the student\u2019s report and resulting visit to Y.W.Q.M.D.",
+  "from": 1071,
+  "to": 1072,
+  "span": "year",
+  "sort_key": [
+   1,
+   5,
+   99,
+   99
+  ],
+  "bucket": "Y.W.Q.M.D.",
+  "lane": "undated"
+ },
+ {
+  "id": 239,
+  "endnote": 88,
+  "from": 366,
+  "to": 367,
+  "date": "YY",
+  "prec": "year",
+  "mode": "expository",
+  "label": "A Dunlop rep catches students reselling rackets in Allston",
+  "date_source": "The note explicitly names Y.Y. and identifies the discovery as a single trip after a visit to E.T.A.",
+  "span": "year",
+  "sort_key": [
+   1,
+   6,
+   99,
+   99
+  ],
+  "bucket": "Y.Y.",
+  "lane": "undated"
+ },
+ {
+  "id": 241,
+  "endnote": 106,
+  "from": 458,
+  "to": 458,
+  "date": "YY",
+  "prec": "inferred",
+  "mode": "expository",
+  "label": "Troeltsch wears Tavis down over cartridge viewers for upperclassmen",
+  "date_source": "The note calls it a two-year-old concession in the Y.D.A.U. account, putting it in Y.Y.",
+  "span": "year",
+  "sort_key": [
+   1,
+   6,
+   99,
+   99
+  ],
+  "bucket": "Y.Y.",
+  "lane": "timeline"
  },
  {
   "from": 1469,
@@ -510,6 +1066,26 @@
   "bucket": "Y.D.P.A.H. (autumn)",
   "lane": "timeline",
   "span": "month"
+ },
+ {
+  "id": 260,
+  "endnote": 352,
+  "label": "Tampered toothbrushes send E.T.A. students to the dentist",
+  "date": "YDAU-01",
+  "prec": "span",
+  "mode": "expository",
+  "date_source": "The note explicitly dates the tamperings and resulting dental visits to January\u2013February Y.D.A.U. The timeline places the entry at the start of that interval.",
+  "from": 1730,
+  "to": 1730,
+  "span": "month",
+  "sort_key": [
+   1,
+   8,
+   1,
+   99
+  ],
+  "bucket": "Y.D.A.U. 01",
+  "lane": "timeline"
  },
  {
   "from": 345,
@@ -850,6 +1426,27 @@
   "span": "day"
  },
  {
+  "id": 271,
+  "endnote": 324,
+  "subnote": "f",
+  "from": 1906,
+  "to": 1908,
+  "label": "Hartigan loses patience with the boys at Orly customs",
+  "date": "YDAU-summer",
+  "prec": "season",
+  "mode": "scene",
+  "date_source": "Subnote f puts the incident in the first month of the previous summer\u2019s Euroclay tour. The locker-room scene takes place November 17 Y.D.A.U.",
+  "span": "month",
+  "sort_key": [
+   1,
+   8,
+   7,
+   99
+  ],
+  "bucket": "Y.D.A.U. (summer)",
+  "lane": "timeline"
+ },
+ {
   "from": 472,
   "to": 510,
   "date": "YDAU-10",
@@ -867,6 +1464,26 @@
   "bucket": "Y.D.A.U. 10",
   "lane": "timeline",
   "span": "month"
+ },
+ {
+  "id": 247,
+  "endnote": 180,
+  "from": 992,
+  "to": 994,
+  "date": "YDAU-10",
+  "prec": "month",
+  "mode": "scene",
+  "label": "Mario looks for Madame Psychosis at WYYY and finds her screen",
+  "date_source": "The absence and the studio visit are recalled under the very late October Y.D.A.U. heading at body paragraphs 4148\u20134152.",
+  "span": "month",
+  "sort_key": [
+   1,
+   8,
+   10,
+   99
+  ],
+  "bucket": "Y.D.A.U. 10",
+  "lane": "timeline"
  },
  {
   "from": 1311,
@@ -984,6 +1601,26 @@
   "bucket": "Y.D.A.U. 11-03",
   "lane": "timeline",
   "span": "day"
+ },
+ {
+  "id": 225,
+  "endnote": 145,
+  "label": "Steeply interviews Orin about his father\u2019s films",
+  "date": "YDAU-11-03",
+  "prec": "day",
+  "mode": "scene",
+  "date_source": "Interview transcript heading gives November 3.",
+  "from": 892,
+  "to": 925,
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   3
+  ],
+  "bucket": "Y.D.A.U. 11-03",
+  "lane": "timeline"
  },
  {
   "from": 932,
@@ -1205,6 +1842,26 @@
   "span": "day"
  },
  {
+  "id": 223,
+  "endnote": 110,
+  "label": "Orin calls Hal about the Qu\u00e9bec separatists",
+  "date": "YDAU-11-07",
+  "prec": "day",
+  "mode": "scene",
+  "date_source": "The opening places the call later on 11/7.",
+  "from": 464,
+  "to": 819,
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   7
+  ],
+  "bucket": "Y.D.A.U. 11-07",
+  "lane": "timeline"
+ },
+ {
   "from": 2183,
   "to": 2204,
   "date": "YDAU-11-07",
@@ -1279,6 +1936,26 @@
   "bucket": "Y.D.A.U. 11-07",
   "lane": "timeline",
   "span": "day"
+ },
+ {
+  "id": 224,
+  "endnote": 134,
+  "label": "Joelle enters Ennet House after her hospital stay",
+  "date": "YDAU-11-08",
+  "prec": "day",
+  "mode": "expository",
+  "date_source": "The note dates her admission to Interdependence Day, 11/8.",
+  "from": 876,
+  "to": 877,
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   8
+  ],
+  "bucket": "Y.D.A.U. 11-08",
+  "lane": "timeline"
  },
  {
   "from": 3079,
@@ -1523,6 +2200,69 @@
   "bucket": "Y.D.A.U. 11-10",
   "lane": "timeline",
   "span": "day"
+ },
+ {
+  "id": 222,
+  "endnote": 90,
+  "label": "Gately and Geoffrey Day argue about AA after the meeting",
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "mode": "scene",
+  "date_source": "Transcript heading dates the exchange after the Brookline meeting.",
+  "from": 372,
+  "to": 434,
+  "time": "until 2329h",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline"
+ },
+ {
+  "id": 256,
+  "endnote": 266,
+  "label": "Tavis meets the injured Eschaton players\u2019 parents while Struck and Pemulis listen in",
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "mode": "scene",
+  "date_source": "The note describes the morning and specifies that Struck and Pemulis listen before lunch. The citing afternoon match is on November 11 Y.D.A.U. (body 6096, passage 138).",
+  "from": 1247,
+  "to": 1248,
+  "time": "morning",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline"
+ },
+ {
+  "id": 221,
+  "endnote": 304,
+  "label": "Struck works on his paper at E.T.A.",
+  "date": "YDAU-11-11",
+  "prec": "day",
+  "mode": "scene",
+  "date_source": "Opening sentence gives the date, time, and dorm room.",
+  "from": 1368,
+  "to": 1437,
+  "time": "2030h",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   11
+  ],
+  "bucket": "Y.D.A.U. 11-11",
+  "lane": "timeline"
  },
  {
   "from": 4858,
@@ -2058,6 +2798,27 @@
   "span": "day"
  },
  {
+  "id": 228,
+  "endnote": 321,
+  "label": "Hal and Pemulis discuss DMZ and giving up marijuana",
+  "date": "YDAU-11-12",
+  "prec": "day",
+  "mode": "scene",
+  "date_source": "The dorm-room scene opens with the date and time.",
+  "from": 1460,
+  "to": 1538,
+  "time": "1930h",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   12
+  ],
+  "bucket": "Y.D.A.U. 11-12",
+  "lane": "timeline"
+ },
+ {
   "id": 175,
   "from": 7753,
   "to": 7759,
@@ -2563,6 +3324,78 @@
    16
   ],
   "bucket": "Y.D.A.U. 11-16",
+  "lane": "timeline"
+ },
+ {
+  "id": 229,
+  "endnote": 324,
+  "label": "Pemulis finds Possalthwaite crying in the locker room",
+  "date": "YDAU-11-17",
+  "prec": "day",
+  "mode": "scene",
+  "date_source": "November 17 heading; Pemulis arrives around 1420h.",
+  "from": 1542,
+  "to": 1629,
+  "time": "~1420h",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   17
+  ],
+  "bucket": "Y.D.A.U. 11-17",
+  "lane": "timeline"
+ },
+ {
+  "id": 230,
+  "endnote": 332,
+  "label": "DeLint questions Pemulis after Wayne\u2019s radio appearance",
+  "date": "YDAU-11-17",
+  "prec": "day",
+  "mode": "scene",
+  "date_source": "The scene has a November 17 heading.",
+  "from": 1639,
+  "to": 1697,
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   17
+  ],
+  "bucket": "Y.D.A.U. 11-17",
+  "lane": "timeline"
+ },
+ {
+  "id": 272,
+  "endnote": 332,
+  "from": 1652,
+  "to": 1676,
+  "excerpts": [
+   [
+    1652,
+    1654
+   ],
+   [
+    1659,
+    1676
+   ]
+  ],
+  "label": "John Wayne takes over the WETA broadcast",
+  "date": "YDAU-11-17",
+  "prec": "day",
+  "time": "afternoon",
+  "mode": "scene",
+  "date_source": "Note 324 announces the broadcast just after the 1420h locker-room scene, and note 332 revisits it in the same day\u2019s disciplinary interview. Alice says Wayne grabbed the microphone. Pemulis suggests Troeltsch prompted him.",
+  "span": "day",
+  "sort_key": [
+   1,
+   8,
+   11,
+   17
+  ],
+  "bucket": "Y.D.A.U. 11-17",
   "lane": "timeline"
  },
  {
@@ -3165,6 +3998,46 @@
   "lane": "timeline"
  },
  {
+  "id": 226,
+  "endnote": 234,
+  "label": "Steeply questions Orin about his family",
+  "date": "YDAU-11",
+  "prec": "month",
+  "mode": "scene",
+  "date_source": "The interview series heading specifies November.",
+  "from": 1102,
+  "to": 1193,
+  "span": "month",
+  "sort_key": [
+   1,
+   8,
+   11,
+   99
+  ],
+  "bucket": "Y.D.A.U. 11",
+  "lane": "timeline"
+ },
+ {
+  "id": 227,
+  "endnote": 269,
+  "label": "Marlon Bain writes to Steeply about Orin and Avril",
+  "date": "YDAU-11",
+  "prec": "month",
+  "mode": "mixed",
+  "date_source": "Bain dates his letter November Y.D.A.U.",
+  "from": 1251,
+  "to": 1314,
+  "span": "month",
+  "sort_key": [
+   1,
+   8,
+   11,
+   99
+  ],
+  "bucket": "Y.D.A.U. 11",
+  "lane": "timeline"
+ },
+ {
   "from": 2944,
   "to": 2968,
   "date": "YDAU-11",
@@ -3301,6 +4174,26 @@
   "bucket": "Y.D.A.U.",
   "lane": "undated",
   "span": "year"
+ },
+ {
+  "id": 236,
+  "endnote": 67,
+  "from": 332,
+  "to": 336,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "mixed",
+  "label": "Off-duty hospital guards tell Hal about Unit 5 at The Unexamined Life",
+  "date_source": "The encounters recur in the Y.D.A.U. account. Body paragraph 524 identifies Blind Bouncer night as a Friday. The guards had already worked on Jim's films when they met Mario.",
+  "span": "year",
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated"
  },
  {
   "from": 388,
@@ -3472,6 +4365,86 @@
   "bucket": "Y.D.A.U.",
   "lane": "undated",
   "span": "year"
+ },
+ {
+  "id": 244,
+  "endnote": 147,
+  "from": 929,
+  "to": 932,
+  "date": "YDAU",
+  "prec": "span",
+  "mode": "expository",
+  "label": "Avril persuades Tavis to admit Steeply to E.T.A. for the profile",
+  "date_source": "By the November 8 Y.D.A.U. dinner, Tavis has already agreed and lost sleep preparing for the visit. The note gives no day for the conversation.",
+  "span": "year",
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated"
+ },
+ {
+  "id": 248,
+  "endnote": 195,
+  "label": "Gately pays for the table Sven repairs",
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "date_source": "Gately breaks the table about seven months into sobriety and marks one year sober in September Y.D.A.U. (body 4270\u20134273). The repair follows the break, but the note gives no interval.",
+  "from": 1024,
+  "to": 1026,
+  "span": "year",
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated"
+ },
+ {
+  "id": 253,
+  "endnote": 224,
+  "label": "Reading William James makes Lenz recognize what he has been doing at night",
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "date_source": "Lenz finds the book at Ennet House during his early sobriety, after he begins walking home alone and before the November 11 Y.D.A.U. walk with Green (body 4985\u20134996 and 5094\u20135135).",
+  "from": 1088,
+  "to": 1089,
+  "span": "year",
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated"
+ },
+ {
+  "id": 254,
+  "endnote": 239,
+  "label": "Charlotte Treat confides her childhood history to Bruce Green",
+  "date": "YDAU",
+  "prec": "year",
+  "mode": "expository",
+  "date_source": "The confidence likely dates to their time together at Ennet House. Treat is nine weeks sober on November 6 Y.D.A.U. (body 2744), and Green already knows her story when he speaks with Lenz on November 11 (body 5378).",
+  "from": 1200,
+  "to": 1202,
+  "span": "year",
+  "sort_key": [
+   1,
+   8,
+   99,
+   99
+  ],
+  "bucket": "Y.D.A.U.",
+  "lane": "undated"
  },
  {
   "from": 1371,
@@ -4336,6 +5309,126 @@
   "bucket": "Y.GLAD 11",
   "lane": "timeline",
   "span": "month"
+ },
+ {
+  "id": 233,
+  "endnote": 40,
+  "from": 283,
+  "to": 285,
+  "date": null,
+  "prec": "none",
+  "mode": "expository",
+  "label": "Marathe offers U.S. intelligence information in exchange for medical care for his wife",
+  "date_source": "The approach precedes the April 30 Y.D.A.U. meeting in body paragraphs 834\u2013852. Note 42 distinguishes the cover story from what Marathe and Steeply understand about his allegiance.",
+  "span": "year",
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated"
+ },
+ {
+  "id": 243,
+  "endnote": 129,
+  "from": 869,
+  "to": 869,
+  "date": null,
+  "prec": "none",
+  "mode": "expository",
+  "label": "Pemulis gets revenge on Miles Penn by tampering with his mirror",
+  "date_source": "Body paragraph 3124 places Penn's bullying at Pemulis's arrival at age eleven. The note says the revenge took more than two years and the November 8 Y.D.A.U. Eschaton account already treats it as past.",
+  "span": "year",
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated"
+ },
+ {
+  "id": 250,
+  "endnote": 211,
+  "label": "Hal and Schacht give Pemulis the paranoid-king poster",
+  "date": null,
+  "prec": "none",
+  "mode": "expository",
+  "date_source": "The gift was for Pemulis\u2019s last birthday as of November 10 Y.D.A.U. (body 4660 and its passage date). The note does not give the birthday.",
+  "from": 1060,
+  "to": 1060,
+  "span": "year",
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated"
+ },
+ {
+  "id": 258,
+  "endnote": 302,
+  "label": "Fortier oversees the train games in which Marathe\u2019s older brothers die",
+  "date": null,
+  "prec": "none",
+  "mode": "expository",
+  "date_source": "Body 3944 places both deaths before the brothers reach marriageable age and recalls that Marathe witnessed one. Neither account dates the games. The beginning of the note concerns Fortier\u2019s later plans.",
+  "from": 1365,
+  "to": 1365,
+  "span": "year",
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated"
+ },
+ {
+  "id": 269,
+  "endnote": 304,
+  "from": 1395,
+  "to": 1396,
+  "label": "Struck\u2019s father dives into the drained family pool",
+  "date": null,
+  "prec": "none",
+  "mode": "expository",
+  "date_source": "The accident occurs one autumn night during Struck\u2019s Rancho Mirage childhood, before he is sent to Rolling Hills Academy. The first paragraph opens with the end of a quotation from Day\u2019s paper.",
+  "span": "year",
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated"
+ },
+ {
+  "id": 259,
+  "endnote": 316,
+  "label": "Mario remembers the drives home from Logan after filming trips with Jim",
+  "date": null,
+  "prec": "none",
+  "mode": "expository",
+  "date_source": "Mario remembers a recurring drive with Jim, Avril, and Tavis during Jim\u2019s filmmaking years, before Jim\u2019s death in Y.T.S.D.B. The note supplies no narrower date.",
+  "from": 1453,
+  "to": 1454,
+  "span": "year",
+  "sort_key": [
+   9,
+   99,
+   99,
+   99
+  ],
+  "bucket": "No date",
+  "lane": "undated"
  },
  {
   "from": 1545,

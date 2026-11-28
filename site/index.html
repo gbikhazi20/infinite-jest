@@ -162,6 +162,7 @@ mark{background:var(--accent-soft);color:inherit;border-bottom:1.5px solid var(-
 .meta{display:flex;flex-wrap:wrap;gap:.3rem .5rem;padding:0 .75rem .55rem 2.75rem;
   font-size:.72rem;color:var(--dim)}
 .meta span{background:var(--bg2);padding:.05rem .45rem;border-radius:4px}
+.meta .endnote{color:var(--accent)}
 .meta .warn{color:var(--accent);background:var(--accent-soft)}
 .meta .time{font-variant-numeric:tabular-nums}
 .prose{display:none;border-top:1px solid var(--line);padding:.9rem 1rem 1rem 1rem}
@@ -248,7 +249,7 @@ fetch('data.json').then(r=>r.json()).then(d=>{
     const id=+e.dataset.id;OPEN.add(id);e.classList.add('open');
     const h=e.querySelector('.phead');if(h)h.setAttribute('aria-expanded','true');
     const pr=e.querySelector('.prose');
-    if(pr&&!pr.querySelector('.para'))pr.insertAdjacentHTML('afterbegin',proseHTML(byId(id).paras.filter(q=>q.p<=POS)));
+    if(pr&&!pr.querySelector('.para'))pr.insertAdjacentHTML('afterbegin',proseHTML(byId(id).paras.filter(q=>q.p<=POS),byId(id).endnote));
   })};
   $('collapse').onclick=()=>{OPEN.clear();document.querySelectorAll('.p.open').forEach(e=>e.classList.remove('open'))};
   addEventListener('keydown',e=>{
@@ -268,7 +269,7 @@ let renderQueued=0;
 function setPos(v){
   const p=Math.max(3,Math.min(D.bookmark,Math.round(+v)||3));
   if(p===POS)return;
-  POS=p;$('num').value=POS;
+  POS=p;$('num').value=POS;HOV=null;tip.style.display='none';
   if(header.classList.contains('compact'))updateChart(true);store.set('ij.pos',POS);
   if(!renderQueued)renderQueued=requestAnimationFrame(()=>{renderQueued=0;render()});
 }
@@ -343,7 +344,7 @@ function bucketLabel(b){
 
 function matches(p){
   if(!Q)return true;
-  const hay=(p.label+' '+(p.note||'')+' '+(p.depicts||'')+' '+(p.date||'')).toLowerCase();
+  const hay=((p.endnote?'Endnote '+p.endnote+(p.subnote||'')+' ':'')+p.label+' '+(p.note||'')+' '+(p.depicts||'')+' '+(p.date||'')).toLowerCase();
   if(hay.includes(Q))return true;
   return p.paras.some(q=>q.p<=POS&&q.t.toLowerCase().includes(Q));
 }
@@ -356,6 +357,7 @@ function passageHTML(p){
   const partial=p.p1>POS;
   const vis=p.paras.filter(q=>q.p<=POS), hid=p.paras.length-vis.length;
   const bits=[];
+  if(p.endnote)bits.push(`<span class="endnote">Endnote ${p.endnote}${esc(p.subnote||'')}</span>`);
   if(p.time)bits.push(`<span class="time">${esc(p.time)}</span>`);
   if(p.prec&&p.prec!=='day'&&p.prec!=='header')bits.push(`<span title="how the date was established">${esc(p.prec)}</span>`);
   if(p.cont)bits.push(`<span>continues #${esc(p.cont)}</span>`);
@@ -374,7 +376,7 @@ function passageHTML(p){
       <span class="lab">${hl(p.label)}</span></div>
     ${bits.length?`<div class="meta">${bits.join('')}</div>`:''}
     <div class="prose">
-      ${open?proseHTML(vis):''}
+      ${open?proseHTML(vis,p.endnote):''}
       ${hid?hiddenHTML(p,vis.length,hid):''}
     </div></article>`;
 }
@@ -383,11 +385,11 @@ function hiddenHTML(p,n,hid){
   return `<div class="hid"><span>${hid} more paragraph${hid>1?'s':''} past p.${POS}</span>
     <span class="bar"><i style="width:${pct}%"></i></span><span>${pct}% read</span></div>`;
 }
-function proseHTML(vis){
+function proseHTML(vis,endnote){
   let last=null;
   return vis.map(q=>{
     const show=q.p!==last;last=q.p;
-    return `<div class="para"><span class="n">${show?q.p:''}</span>
+    return `<div class="para"><span class="n">${show&&!endnote?q.p:''}</span>
       <div class="t">${hl(q.t)}${notesHTML(q.n||[])}</div></div>`}).join('');
 }
 function hl(s){
@@ -448,7 +450,7 @@ function render(){
       if(OPEN.has(id)){OPEN.delete(id);art.classList.remove('open');h.setAttribute('aria-expanded','false')}
       else{OPEN.add(id);art.classList.add('open');h.setAttribute('aria-expanded','true');
         const pr=art.querySelector('.prose');
-        if(!pr.querySelector('.para'))pr.insertAdjacentHTML('afterbegin',proseHTML(p.paras.filter(q=>q.p<=POS)));}
+        if(!pr.querySelector('.para'))pr.insertAdjacentHTML('afterbegin',proseHTML(p.paras.filter(q=>q.p<=POS),p.endnote));}
     };
     h.onclick=toggle;
     h.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}};
@@ -519,7 +521,7 @@ function draw(){
   // dots
   DOTS=[];
   for(const p of D.passages){
-    if(!idx.has(p.id))continue;
+    if(!idx.has(p.id)||(p.endnote&&p.p0>POS))continue;
     const X=px(p.p0),Y=py(idx.get(p.id));
     const on=p.p0<=POS,filt=ON.has(p.mode)&&(!Q||matches(p));
     x.globalAlpha=on?(filt?.95:.18):.12;

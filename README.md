@@ -16,7 +16,7 @@ paragraphs.json  +  sections.json
 page_map.json           (ebook pages → your print edition's pages)
         │
         ▼  (hand work, with scan.py as a lens)
-passages.json           (169 dated passages)
+passages.json           (body and endnote passages)
         │
         ▼  resolve_dates.py
 passages.json (sorted)  +  chronology.json
@@ -60,9 +60,9 @@ cd site && python3 -m http.server     # open http://localhost:8000
 | `anchors.json` | Hand-entered calibration points: `{"page": <print page>, "snippet": "<text at top of that page>"}`. |
 | `page_map.json` | Fitted linear maps for body (ebook page → print page, clamped to 3–981) and notes (char offset → print page, 983–1079), plus edition metadata. Generated. |
 | `years.json` | The nine Subsidized Time years in order (Y.W. … Y.D.A.U., Y.GLAD), as stated in the novel. B.S. (pre-Subsidization) years sort before all of them by real year. |
-| `passages.json` | **The hand-made index** — 169 passages. Each has `from`/`to` (paragraph indices), `section`, `label`, `date`, `prec` (how the date was established: `header`, `day`, `month`, `season`, `year`, `era`, `span`, `inferred`, `thread`, `none`), `mode` (`scene`, `expository`, `mixed`, `reference`), plus optional `time`, `continues_from`, `crosses_midnight`, `nested_in_scene`, `date_conflict`, `date_source`, `depicts`, `note`. `resolve_dates.py` adds `sort_key`, `bucket`, `lane`, `span`. |
+| `passages.json` | **The hand-made index**. Each has `from`/`to` (inclusive paragraph indices), `section` for body passages or `endnote` for note passages, `label`, `date`, `prec` (how the date was established: `header`, `day`, `month`, `season`, `year`, `era`, `span`, `inferred`, `thread`, `none`), `mode` (`scene`, `expository`, `mixed`, `reference`), plus optional `time`, `continues_from`, `crosses_midnight`, `nested_in_scene`, `date_conflict`, `date_source`, `depicts`, `note`. `resolve_dates.py` adds `sort_key`, `bucket`, `lane`, `span`. |
 | `chronology.json` | Story-order spine: buckets of passage ids grouped by date label, each tagged `timeline` or `undated`. Generated. |
-| `site/index.html` | Single-file viewer. Passages grouped by year → day in story order, with a sticky table of contents, a book-order ⇄ story-order map (hover to identify, click to jump), a reading-position slider (remembered in `localStorage`; ←/→ keys step it), full-text search (`/` to focus), mode filter chips (alt-click to solo), and an aside for undated passages. Endnote markers render as superscripts with the note's print page. |
+| `site/index.html` | Single-file viewer. Passages grouped by year → day in story order, with a sticky table of contents, a book-order ⇄ story-order map (hover to identify, click to jump), a reading-position slider (remembered in `localStorage`; ←/→ keys step it), full-text search (`/` to focus), mode filter chips (alt-click to solo), and an aside for undated passages. Endnote markers show the note’s print page on hover. Indexed endnote scenes show a plain endnote tag and the citing body page. |
 | `site/data.json` | The bundle the site renders, gated at `BOOKMARK`: `bookmark`, `years`, `passages`, `buckets`. Generated; contains the book's text. |
 
 ## Workflow for extending the index
@@ -79,3 +79,11 @@ cd site && python3 -m http.server     # open http://localhost:8000
 - `null` — a reference document or passage with no position in time.
 
 Unknown components sort to the end of their bucket, so a day-precise passage precedes a vaguer one in the same year.
+
+### Indexing a scene in an endnote
+
+Add a passage with a fresh numeric `id`, an `endnote` number, and inclusive `from` and `to` indices into `paragraphs.json`’s **notes** array. Use the usual label, mode, and dating fields. Pick the range for the event being dated. Multiple entries can point into the same note. For example, passage 221 covers note 304 at indices 1368–1437. Its opening dates Struck’s work on his paper to November 11 Y.D.A.U. at 2030h.
+
+For separated parts of one scene, `excerpts` lists inclusive `[first, last]` pairs within the note. Set `from` and `to` to the outer bounds. For lettered material, supply the numbered parent in `endnote` and the letter in `subnote`. The EPUB places these paragraphs after note 388. Register the range confirmed by the EPUB link in `SUBNOTE_BOUNDS` in `build_site.py`. Entry 324f uses indices 1906–1908 and unlocks at the citation to 324.
+
+Run `python3 resolve_dates.py` and `python3 build_site.py`. The build finds the note’s numbered marker in the indexed body, derives its citing passage and reveal page, and includes the selected prose once that page is within the bookmark. The slider uses the same page to reveal the whole scene. The map places it at the citation horizontally and its story date vertically.

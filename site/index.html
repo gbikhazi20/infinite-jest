@@ -244,7 +244,12 @@ fetch('data.json').then(r=>r.json()).then(d=>{
   n.max=d.bookmark; n.value=POS;
   n.onchange=()=>setPos(n.value);
   $('q').oninput=()=>{Q=$('q').value.trim().toLowerCase();render()};
-  $('expand').onclick=()=>{document.querySelectorAll('.p').forEach(e=>{e.classList.add('open');OPEN.add(+e.dataset.id)})};
+  $('expand').onclick=()=>{document.querySelectorAll('.p').forEach(e=>{
+    const id=+e.dataset.id;OPEN.add(id);e.classList.add('open');
+    const h=e.querySelector('.phead');if(h)h.setAttribute('aria-expanded','true');
+    const pr=e.querySelector('.prose');
+    if(pr&&!pr.querySelector('.para'))pr.insertAdjacentHTML('afterbegin',proseHTML(byId(id).paras.filter(q=>q.p<=POS)));
+  })};
   $('collapse').onclick=()=>{OPEN.clear();document.querySelectorAll('.p.open').forEach(e=>e.classList.remove('open'))};
   addEventListener('keydown',e=>{
     if(e.target.matches('input'))return;
